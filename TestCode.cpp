@@ -216,6 +216,13 @@ int main()
 	pIn->GetPointClicked(x,y);	//Wait for any click
 
 	/// TODO:
+	for (int i = 0; i < 5; i++) {
+		int vcell = pIn->GetUserAction();
+		int hcell = pIn->GetUserAction();
+		CellPosition C(vcell,hcell);
+		int l = C.GetCellNum();
+		pOut->PrintMessage("Cellnum = " + l);
+	}
 	// 1- Read from user two integers representing vCell and hCell
 	// 2- Creates a CellPosition object of them
 	// 3- Use the function GetCellNum() to get the corresponding Cell Number (it used function : GetCellNumFromPosition() inside it)
@@ -229,6 +236,14 @@ int main()
 	pIn->GetPointClicked(x,y);	//Wait for any click
 
 	/// TODO:
+	for (int i=0 ; i<5 ; i++){
+		int cellnum = pIn->GetUserAction();
+		CellPosition C(cellnum);
+		pOut->PrintMessage("vCell = " + C.VCell());
+		pOut->PrintMessage("hCell = " + C.HCell());
+
+	}
+
 	// 1- Read from user one integer representing cellNum
 	// 2- Creates a CellPosition object of that integer using that constructor: CellPosition (int cellNum);
 	//   --> it uses the function : GetCellPositionFromNum () inside it
@@ -263,9 +278,9 @@ int main()
 			break;
 
 		case TO_PLAY_MODE:
-			pOut->PrintPlayersInfo("P0(100,3),P1(100,3),P2(100,3),P3(100,3) | Curr = 1");
 			///TODO:  Call Function (PrintPlayersInfo) of Class Output with a string similar to 
 			//        the one given in the screenshot of project document
+			pOut->PrintPlayersInfo("P0(100,3),P1(100,3),P2(100,3),P3(100,3) | Curr = 1");
 
 			pOut->PrintMessage("Action: TO_PLAY_MODE , Click anywhere");
 			pOut->CreatePlayModeToolBar();
