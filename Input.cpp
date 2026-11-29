@@ -118,6 +118,8 @@ ActionType Input::GetUserAction() const
 			case ITM_INPUT_DICE_VALUE: return INPUT_DICE_VALUE;
 			case ITM_NEW_GAME: return NEW_GAME;
 			case ITM_SWITCH_TO_DESIGN_MODE: return TO_DESIGN_MODE;
+			default: return EMPTY;
+
 			}
 		}
 		if ((y >= UI.ToolBarHeight) && (y < UI.height - UI.StatusBarHeight))
@@ -144,13 +146,10 @@ CellPosition Input::GetCellClicked() const
 		{
 			///TODO: SetHCell and SetVCell of the object cellPost appropriately
 			//       using the coordinates x, y and the appropriate variables of the UI_Info Object (UI)
-			int h = (y - UI.ToolBarHeight);
-			int w = x;
-			if (h < 9*UI.CellWidth && w <11*UI.CellWidth)
-			{
-				cellPos.SetHCell(w);
-				cellPos.SetVCell(h);
-			}
+			int v = (y - UI.ToolBarHeight) / UI.CellHeight;
+			int h = x / UI.CellWidth;
+			cellPos.SetHCell(v);
+			cellPos.SetHCell(h);
 		}
 	}
 
