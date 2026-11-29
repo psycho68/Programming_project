@@ -120,7 +120,7 @@ int main()
 
 	///TODO: Add code here to 
 	int num = pIn->GetInteger(pOut);
-	cout << "you entered: " << num << endl;
+	pOut->PrintMessage("You Entered: " + to_string(num));//mesh 3aref yenfa3 wala la
 	pIn->GetPointClicked(x, y);
 	// 1- Call GetInteger Function and receive its returned integer
 	// 2- Print it in the status bar in this format:   You Entered: 116
@@ -139,6 +139,13 @@ int main()
 
 
 	///TODO: Add code here to 
+	CellPosition pos;
+	for (int i = 0;i < 5;i++)
+	{
+		pos = pIn->GetCellClicked();
+		pOut->PrintMessage("VCell = " + to_string(pos.VCell()) + "   HCell = " + to_string(pos.HCell()));
+
+	}
 	// 1- Call function GetCellClicked
 	// 2- Print on the status bar the vCell and hCell of the clicked cell
 	// 3- Repeat Step 1 and 2 five times
@@ -156,6 +163,9 @@ int main()
 
 
 	///TODO: Add code here to 
+	string str = pIn->GetString(pOut);
+	pOut->ClearStatusBar();
+	pOut->PrintMessage("You entered: " + str);
 	// 1- Read a string from the user on the status bar
 	// 2- After reading the string clear the status bar
 	// 3- print on the status bar "You Entered: " then print the string
@@ -180,6 +190,18 @@ int main()
 	CellPosition cellpos_1(0, 0);
 
 	///TODO:
+	for(int i=0;i<5;i++)
+	int num = pIn->GetInteger(pOut);
+	cellpos_1.SetVCell(num);
+	pOut->PrintMessage("Now the vCell= " + to_string(cellpos_1.VCell()));
+	pIn->GetPointClicked(x, y);
+	for (int i = 0;i < 5;i++)
+		int num = pIn->GetInteger(pOut);
+	cellpos_1.SetHCell(num);
+	pOut->PrintMessage("Now the hCell= " + to_string(cellpos_1.HCell()));
+	pIn->GetPointClicked(x, y);
+
+
 	// 1- Ask user to enter an integer and read it using GetInteger()
 	// 2- Call SetVCell() of cellpos_1 with that integer
 	// 3- Print GetVCell() of cellpos_1 as follows: "Now the vCell = 5" (assuming the entered integer is 5)
