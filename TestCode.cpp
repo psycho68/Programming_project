@@ -229,7 +229,6 @@ int main()
 	pIn->GetPointClicked(x,y);	//Wait for any click
 
 	/// TODO:
-
 	// 1- Read from user one integer representing cellNum
 	// 2- Creates a CellPosition object of that integer using that constructor: CellPosition (int cellNum);
 	//   --> it uses the function : GetCellPositionFromNum () inside it
@@ -264,7 +263,7 @@ int main()
 			break;
 
 		case TO_PLAY_MODE:
-			pOut->PrintPlayersInfo("To play mode");
+			pOut->PrintPlayersInfo("P0(100,3),P1(100,3),P2(100,3),P3(100,3) | Curr = 1");
 			///TODO:  Call Function (PrintPlayersInfo) of Class Output with a string similar to 
 			//        the one given in the screenshot of project document
 
