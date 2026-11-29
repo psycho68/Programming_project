@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\colors.obj",
+            "outputs": [
+                ".\\Debug\\colors.cpp.obj.dt.module.json",
+                ".\\Debug\\colors.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
