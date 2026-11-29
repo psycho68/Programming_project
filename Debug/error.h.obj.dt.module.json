@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\error.obj",
+            "outputs": [
+                ".\\Debug\\error.h.obj.dt.module.json",
+                ".\\Debug\\error.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

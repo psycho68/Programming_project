@@ -1,6 +1,7 @@
 #include "Input.h"
 #include "Output.h"
-
+#include<iostream>
+using namespace std;
 //This is a test code to test the Input and Output classes
 
 int main()
@@ -49,6 +50,11 @@ int main()
 	///TODO: Call Function DrawCell of Class Ouput Multiple Times
 	///       to draw cells in the cell positions declared above
 	///       with their respective card codes:LDR, etc.
+	pOut->DrawCell(card_ldr, "LDR", false);
+	pOut->DrawCell(card_cel, "CEL", false);
+	pOut->DrawCell(card_dic, "DIC", false);
+	pOut->DrawCell(card_kng, "KNG", false);
+	pOut->DrawCell(card_nyt, "NYT", false);
 	
 
 	pOut->PrintMessage("Highlighting cell number 1 and 99,  Click to continue");
@@ -57,7 +63,8 @@ int main()
 	
 	///TODO: Call Function DrawCell of Class Ouput Multiple Times
 	///       to highlight cell number 1 and 99: card_dic and card_cel
-
+	pOut->DrawCell(1, "", true);
+	pOut->DrawCell(99, "", true);
 
 	pOut->PrintMessage("FINISHED - Drawing (Cells with CARDS) + Highlighted Test,  Click to continue");
 	pIn->GetPointClicked(x,y);	//Wait for any click
@@ -75,6 +82,14 @@ int main()
 
 	///TODO: Call Function DrawPlayer of Class Ouput Multiple Times
 	///       to draw the following players:
+	pOut->DrawPlayer(player_pos1, 0, UI.PlayerColors[0]);
+	pOut->DrawPlayer(player_pos1, 1, UI.PlayerColors[1]);
+	pOut->DrawPlayer(player_pos1, 2, UI.PlayerColors[2]);
+	pOut->DrawPlayer(player_pos1, 3, UI.PlayerColors[3]);
+	pOut->DrawPlayer(player_pos2, 0, UI.PlayerColors[0]);
+	pOut->DrawPlayer(player_pos3, 1, UI.PlayerColors[1]);
+	pOut->DrawPlayer(player_pos3, 5, UI.PlayerColors[1]);
+	pOut->DrawPlayer(player_pos3, -1, UI.PlayerColors[1]);
 	///       playerNum (0) with color (PlayerColors[0] defined in UI object) in cell position (player_pos1 declared above) 
 	///       playerNum (1) with color (PlayerColors[1] defined in UI object) in cell position (player_pos1 declared above) 
 	///       playerNum (2) with color (PlayerColors[2] defined in UI object) in cell position (player_pos1 declared above) 
@@ -104,6 +119,9 @@ int main()
 
 
 	///TODO: Add code here to 
+	int num = pIn->GetInteger(pOut);
+	cout << "you entered: " << num << endl;
+	pIn->GetPointClicked(x, y);
 	// 1- Call GetInteger Function and receive its returned integer
 	// 2- Print it in the status bar in this format:   You Entered: 116
 	//    (assuming the entered number is 116)
