@@ -229,6 +229,7 @@ int main()
 	pIn->GetPointClicked(x,y);	//Wait for any click
 
 	/// TODO:
+
 	// 1- Read from user one integer representing cellNum
 	// 2- Creates a CellPosition object of that integer using that constructor: CellPosition (int cellNum);
 	//   --> it uses the function : GetCellPositionFromNum () inside it
@@ -263,7 +264,7 @@ int main()
 			break;
 
 		case TO_PLAY_MODE:
-
+			pOut->PrintPlayersInfo("To play mode");
 			///TODO:  Call Function (PrintPlayersInfo) of Class Output with a string similar to 
 			//        the one given in the screenshot of project document
 
@@ -273,6 +274,38 @@ int main()
 
 
 			///TODO:  ADD Cases similarly for ALL the remaining actions of DESIGN Mode
+		case COPY_CARD:
+			pOut->PrintMessage("Action: COPY_CARD , Click anywhere");
+			break;
+
+		case SELECT_CARD:
+			pOut->PrintMessage("Action: SELECT_CARD , Click anywhere");
+			break;
+
+
+		case PASTE_CARD:
+			pOut->PrintMessage("Action: PASTE_CARD , Click anywhere");
+			break;
+
+		case DELETE_CARD:
+			pOut->PrintMessage("Action: DELETE_CARD , Click anywhere");
+			break;
+
+		case MOVE_CARD:
+			pOut->PrintMessage("Action: MOVE_CARD , Click anywhere");
+			break;
+
+		case SHUFFLE_CARD:
+			pOut->PrintMessage("Action: SHUFFLE_CARD , Click anywhere");
+			break;
+
+		case SAVE_GRID:
+			pOut->PrintMessage("Action: SAVE_GRID , Click anywhere");
+			break;
+
+		case OPEN_GRID:
+			pOut->PrintMessage("Action: OPEN_GRID , Click anywhere");
+			break;
 
 
 		case ROLL_DICE:
@@ -287,6 +320,13 @@ int main()
 
 			///TODO:  ADD Cases similarly for ALL the remaining actions of PLAY Mode
 
+		case INPUT_DICE_VALUE:
+			pOut->PrintMessage("Action: INPUT_DICE_VALUE , Click anywhere");
+			break;
+
+		case NEW_GAME:
+			pOut->PrintMessage("Action: NEW_GAME , Click anywhere");
+			break;
 		}
 	}while(ActType != EXIT);
 
