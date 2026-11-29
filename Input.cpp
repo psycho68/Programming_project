@@ -148,7 +148,7 @@ CellPosition Input::GetCellClicked() const
 			//       using the coordinates x, y and the appropriate variables of the UI_Info Object (UI)
 			int v = (y - UI.ToolBarHeight) / UI.CellHeight;
 			int h = x / UI.CellWidth;
-			cellPos.SetHCell(v);
+			cellPos.SetVCell(v);
 			cellPos.SetHCell(h);
 		}
 	}
