@@ -339,5 +339,3 @@ int main()
 	delete pOut;	
 	return 0;
 }
-
-
