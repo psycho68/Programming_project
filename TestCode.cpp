@@ -220,11 +220,13 @@ int main()
 
 	/// TODO:
 	for (int i = 0; i < 5; i++) {
-		int vcell = pIn->GetInteger(pOut);
-		int hcell = pIn->GetInteger(pOut);
+		int vcell = pIn->GetUserAction();
+		int hcell = pIn->GetUserAction();
 		CellPosition C(vcell,hcell);
 		int l = C.GetCellNum();
 		pOut->PrintMessage("Cellnum = " + to_string(l));
+		pIn->GetPointClicked(x, y);
+
 	}
 	// 1- Read from user two integers representing vCell and hCell
 	// 2- Creates a CellPosition object of them
