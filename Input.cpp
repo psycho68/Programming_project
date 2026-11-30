@@ -46,8 +46,7 @@ int Input::GetInteger(Output *pO) const
 {
 	string label = GetString(pO);
 	if (label == "") { return 0; }
-	int labelnum = stoi(label);
-	return labelnum;
+	return stoi(label);
 
 	///TODO: implement the GetInteger function as described in Input.h file 
 	//       using function GetString() defined above and function stoi()

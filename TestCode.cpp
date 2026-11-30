@@ -6,15 +6,15 @@ using namespace std;
 
 int main()
 {
-	int x,y;
+	int x, y;
 
 	//Create Input and Output objects to test
-	Output * pOut = new Output();
-	Input * pIn = pOut->CreateInput();
+	Output* pOut = new Output();
+	Input* pIn = pOut->CreateInput();
 
 	//Starting the test
 	pOut->PrintMessage("This demo is to test classes of phase 1, Click anywhere to start the test");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	///////////////////////////////////////////////////////////////////////////////////
@@ -24,7 +24,7 @@ int main()
 	///////////////////////////////////////////////////////////////////////////////////
 
 	pOut->PrintMessage("TEST1: Drawing Tool bar, Grid and Status bar, Click anywhere to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	///////////////////////////////////////////////////////////////////////////////////
@@ -33,18 +33,18 @@ int main()
 	///////////////////////////////////////////////////////////////////////////////////
 
 	pOut->PrintMessage("TEST2: Testing the [ Output ] class, Click anywhere to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	/// 2.1- Drawing Cells with Cards Test ///
 	/// ===================================
 	pOut->PrintMessage("2.1- Drawing (Cells with CARDS) + Highlighted Test,  Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
-	CellPosition card_ldr (0, 0);  // assume card code is : LDR (normal card), cellNum 89
-	CellPosition card_cel (0, 10); // assume card code is : CEL (normal card), cellNum 99	
-	CellPosition card_dic (8, 0);  // assume card code is : DIC (normal card), cellNum 1
-	CellPosition card_kng (8, 10); // assume card code is : KNG (chess card),  cellNum 11
-	CellPosition card_nyt (4, 5); // assume card code is : NYT  (chess card),  cellNum 50
+	CellPosition card_ldr(0, 0);  // assume card code is : LDR (normal card), cellNum 89
+	CellPosition card_cel(0, 10); // assume card code is : CEL (normal card), cellNum 99	
+	CellPosition card_dic(8, 0);  // assume card code is : DIC (normal card), cellNum 1
+	CellPosition card_kng(8, 10); // assume card code is : KNG (chess card),  cellNum 11
+	CellPosition card_nyt(4, 5); // assume card code is : NYT  (chess card),  cellNum 50
 
 
 	///TODO: Call Function DrawCell of Class Ouput Multiple Times
@@ -55,29 +55,29 @@ int main()
 	pOut->DrawCell(card_dic, "DIC", false);
 	pOut->DrawCell(card_kng, "KNG", false);
 	pOut->DrawCell(card_nyt, "NYT", false);
-	
+
 
 	pOut->PrintMessage("Highlighting cell number 1 and 99,  Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
-	
+
 	///TODO: Call Function DrawCell of Class Ouput Multiple Times
 	///       to highlight cell number 1 and 99: card_dic and card_cel
-	pOut->DrawCell(1, "", true);
-	pOut->DrawCell(99, "", true);
+	pOut->DrawCell(1, "DIC", true);
+	pOut->DrawCell(99, "CEL", true);
 
 	pOut->PrintMessage("FINISHED - Drawing (Cells with CARDS) + Highlighted Test,  Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	/// 2.2- Drawing Players Test ///
 	/// ==============================
 	pOut->PrintMessage("2.2- Drawing (Players) Test,  Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
-	CellPosition player_pos1 (8, 0);  // cellNum 1
-	CellPosition player_pos2 (2, 18); // Tests the validation
-	CellPosition player_pos3 (2, 5);  // cellNum 72
+	CellPosition player_pos1(8, 0);  // cellNum 1
+	CellPosition player_pos2(2, 18); // Tests the validation
+	CellPosition player_pos3(2, 5);  // cellNum 72
 
 
 	///TODO: Call Function DrawPlayer of Class Ouput Multiple Times
@@ -102,7 +102,7 @@ int main()
 
 
 	pOut->PrintMessage("FINISHED - Drawing (Players) Test,  Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	///////////////////////////////////////////////////////////////////////////////////
 	// TEST 3: 
@@ -110,12 +110,12 @@ int main()
 	///////////////////////////////////////////////////////////////////////////////////
 
 	pOut->PrintMessage("TEST3: Now Time to test class [ Input ], Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	/// 3.1- Getting Integer ///
 	/// ===========================
 	pOut->PrintMessage("3.1- (GetInteger) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	///TODO: Add code here to 
@@ -130,12 +130,12 @@ int main()
 
 
 	pOut->PrintMessage("FINISHED - (GetInteger) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	/// 3.2- Getting Cell Clicked ///
 	/// =========================
 	pOut->PrintMessage("3.2- (GetCellClicked) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	///TODO: Add code here to 
@@ -153,13 +153,13 @@ int main()
 
 
 	pOut->PrintMessage("FINISHED - (GetCellClicked) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	/// 3.3- Reading a String ///
 	/// =====================
 	pOut->PrintMessage("3.3- (GetString) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 
 	///TODO: Add code here to 
@@ -174,7 +174,7 @@ int main()
 
 
 	pOut->PrintMessage("FINISHED - (GetString) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	///////////////////////////////////////////////////////////////////////////////////
 	// TEST 4:	
@@ -182,27 +182,27 @@ int main()
 	///////////////////////////////////////////////////////////////////////////////////
 
 	pOut->PrintMessage("TEST4: Testing the [ CellPosition ] class, Click anywhere to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	pOut->PrintMessage("4.1- (Setters with Validation) Test, Click to continue");
-	pIn->GetPointClicked(x,y);	//Wait for any click
+	pIn->GetPointClicked(x, y);	//Wait for any click
 
 	CellPosition cellpos_1(0, 0);
 
 	///TODO:
-	for(int i=0;i<5;i++)
-	int num = pIn->GetInteger(pOut);
-	cellpos_1.SetVCell(num);
-	pOut->PrintMessage("Now the vCell= " + to_string(cellpos_1.VCell()));
-	pIn->GetPointClicked(x, y);
-	for (int i = 0;i < 5;i++)
+	for (int i = 0;i < 5;i++){
+		pOut->PrintMessage("Enter an integer: ");
 		int num = pIn->GetInteger(pOut);
-	cellpos_1.SetHCell(num);
-	pOut->PrintMessage("Now the hCell= " + to_string(cellpos_1.HCell()));
-	pIn->GetPointClicked(x, y);
-
-
-	// 1- Ask user to enter an integer and read it using GetInteger()
+	    cellpos_1.SetVCell(num);
+	    pOut->PrintMessage("Now the vCell= " + to_string(cellpos_1.VCell()));
+	    pIn->GetPointClicked(x, y);
+		pOut->PrintMessage("Enter an integer: ");
+	    int num2 = pIn->GetInteger(pOut);
+	    cellpos_1.SetHCell(num2);
+	    pOut->PrintMessage("Now the hCell= " + to_string(cellpos_1.HCell()));
+	    pIn->GetPointClicked(x, y);
+    }
+    // 1- Ask user to enter an integer and read it using GetInteger()
 	// 2- Call SetVCell() of cellpos_1 with that integer
 	// 3- Print GetVCell() of cellpos_1 as follows: "Now the vCell = 5" (assuming the entered integer is 5)
 	// 4- Call GetPointClicked()
@@ -221,7 +221,7 @@ int main()
 		int hcell = pIn->GetUserAction();
 		CellPosition C(vcell,hcell);
 		int l = C.GetCellNum();
-		pOut->PrintMessage("Cellnum = " + l);
+		pOut->PrintMessage("Cellnum = " + to_string(l));
 	}
 	// 1- Read from user two integers representing vCell and hCell
 	// 2- Creates a CellPosition object of them
@@ -239,8 +239,7 @@ int main()
 	for (int i=0 ; i<5 ; i++){
 		int cellnum = pIn->GetUserAction();
 		CellPosition C(cellnum);
-		pOut->PrintMessage("vCell = " + C.VCell());
-		pOut->PrintMessage("hCell = " + C.HCell());
+		pOut->PrintMessage("vCell = " + to_string(C.VCell()) + "hCell = " + to_string(C.HCell()));
 
 	}
 
