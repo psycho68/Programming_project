@@ -288,10 +288,9 @@ int main()
 		case TO_PLAY_MODE:
 			///TODO:  Call Function (PrintPlayersInfo) of Class Output with a string similar to 
 			//        the one given in the screenshot of project document
-			pOut->PrintPlayersInfo("P0(100,3),P1(100,3),P2(100,3),P3(100,3) | Curr = 1");
-
 			pOut->PrintMessage("Action: TO_PLAY_MODE , Click anywhere");
 			pOut->CreatePlayModeToolBar();
+			pOut->PrintPlayersInfo("P0(100,3),P1(100,3),P2(100,3),P3(100,3) | Curr = 1");
 			break;
 
 
