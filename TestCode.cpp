@@ -120,6 +120,7 @@ int main()
 
 	///TODO: Add code here to 
 	int num = pIn->GetInteger(pOut);
+	pOut->PrintMessage("Enter Integer: ");
 	pOut->PrintMessage("You Entered: " + to_string(num));//mesh 3aref yenfa3 wala la
 	pIn->GetPointClicked(x, y);
 	// 1- Call GetInteger Function and receive its returned integer
@@ -167,6 +168,7 @@ int main()
 	string str = pIn->GetString(pOut);
 	pOut->ClearStatusBar();
 	pOut->PrintMessage("You entered: " + str);
+	pIn->GetPointClicked(x, y);
 	// 1- Read a string from the user on the status bar
 	// 2- After reading the string clear the status bar
 	// 3- print on the status bar "You Entered: " then print the string
@@ -238,10 +240,12 @@ int main()
 
 	/// TODO:
 	for (int i=0 ; i<5 ; i++){
+		pOut->PrintMessage("Enter integer: ");
 		int cellnum = pIn->GetUserAction();
 		pOut->ClearStatusBar();
 		CellPosition C(cellnum);
 		pOut->PrintMessage("vCell = " + to_string(C.VCell()) + " hCell = " + to_string(C.HCell()));
+		pIn->GetPointClicked(x, y);
 
 	}
 
