@@ -163,6 +163,7 @@ int main()
 
 
 	///TODO: Add code here to 
+	pOut->PrintMessage("Enter string: ");
 	string str = pIn->GetString(pOut);
 	pOut->ClearStatusBar();
 	pOut->PrintMessage("You entered: " + str);
@@ -238,8 +239,9 @@ int main()
 	/// TODO:
 	for (int i=0 ; i<5 ; i++){
 		int cellnum = pIn->GetUserAction();
+		pOut->ClearStatusBar();
 		CellPosition C(cellnum);
-		pOut->PrintMessage("vCell = " + to_string(C.VCell()) + "hCell = " + to_string(C.HCell()));
+		pOut->PrintMessage("vCell = " + to_string(C.VCell()) + " hCell = " + to_string(C.HCell()));
 
 	}
 

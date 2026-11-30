@@ -1,5 +1,3 @@
 ﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
   TestCode.cpp
-  CellPosition.cpp
-  Generating Code...
   PT-Project.vcxproj -> C:\Phase1_Code\Phase1_Code\Debug\PT Project.exe
