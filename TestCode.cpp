@@ -194,12 +194,12 @@ int main()
 
 	///TODO:
 	for (int i = 0;i < 5;i++){
-		pOut->PrintMessage("Enter an integer: ");
+		pOut->PrintMessage("Enter vCell: ");
 		int num = pIn->GetInteger(pOut);
 	    cellpos_1.SetVCell(num);
 	    pOut->PrintMessage("Now the vCell= " + to_string(cellpos_1.VCell()));
 	    pIn->GetPointClicked(x, y);
-		pOut->PrintMessage("Enter an integer: ");
+		pOut->PrintMessage("Enter hCell: ");
 	    int num2 = pIn->GetInteger(pOut);
 	    cellpos_1.SetHCell(num2);
 	    pOut->PrintMessage("Now the hCell= " + to_string(cellpos_1.HCell()));
@@ -220,13 +220,14 @@ int main()
 
 	/// TODO:
 	for (int i = 0; i < 5; i++) {
-		int vcell = pIn->GetUserAction();
-		int hcell = pIn->GetUserAction();
-		CellPosition C(vcell,hcell);
+		pOut->PrintMessage("Enter vCell: ");
+		int vcell = pIn->GetInteger(pOut);
+		pOut->PrintMessage("Enter hCell: ");
+		int hcell = pIn->GetInteger(pOut);
+		CellPosition C(vcell, hcell);
 		int l = C.GetCellNum();
 		pOut->PrintMessage("Cellnum = " + to_string(l));
 		pIn->GetPointClicked(x, y);
-
 	}
 	// 1- Read from user two integers representing vCell and hCell
 	// 2- Creates a CellPosition object of them
