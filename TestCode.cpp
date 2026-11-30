@@ -119,8 +119,8 @@ int main()
 
 
 	///TODO: Add code here to 
-	int num = pIn->GetInteger(pOut);
 	pOut->PrintMessage("Enter Integer: ");
+	int num = pIn->GetInteger(pOut);
 	pOut->PrintMessage("You Entered: " + to_string(num));//mesh 3aref yenfa3 wala la
 	pIn->GetPointClicked(x, y);
 	// 1- Call GetInteger Function and receive its returned integer
@@ -220,8 +220,8 @@ int main()
 
 	/// TODO:
 	for (int i = 0; i < 5; i++) {
-		int vcell = pIn->GetUserAction();
-		int hcell = pIn->GetUserAction();
+		int vcell = pIn->GetInteger(pOut);
+		int hcell = pIn->GetInteger(pOut);
 		CellPosition C(vcell,hcell);
 		int l = C.GetCellNum();
 		pOut->PrintMessage("Cellnum = " + to_string(l));
@@ -241,7 +241,7 @@ int main()
 	/// TODO:
 	for (int i=0 ; i<5 ; i++){
 		pOut->PrintMessage("Enter integer: ");
-		int cellnum = pIn->GetUserAction();
+		int cellnum = pIn->GetInteger(pOut);
 		pOut->ClearStatusBar();
 		CellPosition C(cellnum);
 		pOut->PrintMessage("vCell = " + to_string(C.VCell()) + " hCell = " + to_string(C.HCell()));
