@@ -1,2 +1,0 @@
-C:\ACTUAL_project\Debug\PT Project.exe
-C:\Phase1_Code\Phase1_Code\Debug\PT Project.exe
