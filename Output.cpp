@@ -414,4 +414,3 @@ Output::~Output()
 	// deallocating the window object
 	delete pWind;
 }
-//ay haga to check
