@@ -1,5 +1,6 @@
 #include "Player.h"
-
+#include "Output.h"
+#include "CellPosition.h"
 #include "NormalCard.h"
 #include "ChessCard.h"
 
@@ -38,14 +39,15 @@ int Player::GetLives() const
 void Player::Draw(Output* pOutput) const
 {
 	color playerColor = UI.PlayerColors[playerNum];
-
-
+	pOutput->DrawPlayer(pCell->GetCellPosition(), playerNum, playerColor);
 	///TODO: use the appropriate output function to draw the player with "playerColor"
 
 }
 
 void Player::ClearDrawing(Output* pOutput) const
 {
+	Card* cptr = pCell->GetCard();
+	pOutput->DrawPlayer(pCell->GetCellPosition(), playerNum,cptr->GetCellColor());
 	// To remove the player from cell, draw the player circle with the cell background color
 
 	color cellColor;
