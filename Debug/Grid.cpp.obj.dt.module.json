@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Grid.obj",
+            "outputs": [
+                ".\\Debug\\Grid.cpp.obj.dt.module.json",
+                ".\\Debug\\Grid.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

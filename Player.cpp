@@ -38,6 +38,7 @@ int Player::GetLives() const
 
 void Player::Draw(Output* pOutput) const
 {
+
 	color playerColor = UI.PlayerColors[playerNum];
 	pOutput->DrawPlayer(pCell->GetCellPosition(), playerNum, playerColor);
 	///TODO: use the appropriate output function to draw the player with "playerColor"
@@ -48,9 +49,12 @@ void Player::ClearDrawing(Output* pOutput) const
 {
 	// To remove the player from cell, draw the player circle with the cell background color
 
-	color cellColor;
-	Card* cptr = pCell->GetCard();
-	cellColor = cptr->GetCellColor();
+	color cellColor = UI.CellColor_NoCard; //if the cell has no card
+
+	Card* pCard = pCell->GetCard();
+	if (pCard != NULL)
+		cellColor = pCard->GetCellColor(); //if normal or chess card
+
 	pOutput->DrawPlayer(pCell->GetCellPosition(), playerNum, cellColor);
 
 	///TODO: Use UI.CellColor_NoCard, UI.CellColor_HasNormCard, UI.CellColor_HasChessCard 
@@ -79,10 +83,15 @@ void Player::Move(Grid * pGrid, int diceNumber)
 	CellPosition position = pCell->GetCellPosition();
 	// 2- Get the player current cell position, say "position", and add to it the diceNumber to update it with the new position
 	//    Using the appropriate function of CellPosition class
-	pGrid->UpdatePlayerCell(this, position)
+	CellPosition pos = pCell->GetCellPosition();
+	int oldCell = pos.GetCellNum();
+	pos.AddCellNum(diceNumber);
+
+	if (pos.GetCellNum() == oldCell)
+		return; // if dice goes past the end cell then nothing to update
 	// 3- Use pGrid->UpdatePlayerCell() func to Update player's cell POINTER (pCell) with the cell in the passed "position" (the updated one)
-	//    the importance of this function is that it Updates the pCell pointer of the player and Draws it in the new position
-		if ()
+	// the importance of this function is that it Updates the pCell pointer of the player and Draws it in the new position
+	pGrid->UpdatePlayerCell(this, position);
 	// 4- If the destination cell of the move contains another existing player, kill the existing player (Collision Rule)
 
 	// 5- Apply() the card of the reached destination cell (if any)
