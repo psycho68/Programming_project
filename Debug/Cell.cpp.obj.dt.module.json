@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Cell.obj",
+            "outputs": [
+                ".\\Debug\\Cell.cpp.obj.dt.module.json",
+                ".\\Debug\\Cell.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

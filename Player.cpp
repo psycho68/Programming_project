@@ -46,12 +46,12 @@ void Player::Draw(Output* pOutput) const
 
 void Player::ClearDrawing(Output* pOutput) const
 {
-	Card* cptr = pCell->GetCard();
-	pOutput->DrawPlayer(pCell->GetCellPosition(), playerNum,cptr->GetCellColor());
 	// To remove the player from cell, draw the player circle with the cell background color
 
 	color cellColor;
-
+	Card* cptr = pCell->GetCard();
+	cellColor = cptr->GetCellColor();
+	pOutput->DrawPlayer(pCell->GetCellPosition(), playerNum, cellColor);
 
 	///TODO: Use UI.CellColor_NoCard, UI.CellColor_HasNormCard, UI.CellColor_HasChessCard 
 	//       appropriately to set the cellColor variable. 
@@ -73,15 +73,16 @@ void Player::Move(Grid * pGrid, int diceNumber)
 
 
 	// == Here are some guideline steps (numbered below) to implement this function ==
-	
-	// 1- Set the justRolledDiceNum with the passed diceNumber, this data is used in some cards
+	justRolledDiceNum = diceNumber;
 
+	// 1- Set the justRolledDiceNum with the passed diceNumber, this data is used in some cards
+	CellPosition position = pCell->GetCellPosition();
 	// 2- Get the player current cell position, say "position", and add to it the diceNumber to update it with the new position
 	//    Using the appropriate function of CellPosition class
-
+	pGrid->UpdatePlayerCell(this, position)
 	// 3- Use pGrid->UpdatePlayerCell() func to Update player's cell POINTER (pCell) with the cell in the passed "position" (the updated one)
 	//    the importance of this function is that it Updates the pCell pointer of the player and Draws it in the new position
-
+		if ()
 	// 4- If the destination cell of the move contains another existing player, kill the existing player (Collision Rule)
 
 	// 5- Apply() the card of the reached destination cell (if any)
