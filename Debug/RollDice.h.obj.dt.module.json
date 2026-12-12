@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\RollDice.obj",
+            "outputs": [
+                ".\\Debug\\RollDice.h.obj.dt.module.json",
+                ".\\Debug\\RollDice.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
