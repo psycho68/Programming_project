@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\RollDiceAction.obj",
+            "outputs": [
+                ".\\Debug\\RollDiceAction.h.obj.dt.module.json",
+                ".\\Debug\\RollDiceAction.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
