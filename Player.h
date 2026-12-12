@@ -13,6 +13,9 @@ class Player
 	int lives;	     	   // current number of player lives
 	int health;		       // current value of player's health
 	int justRolledDiceNum; // the current dice number which is just rolled by the player
+
+	static const int INITIAL_LIVES = 3;    // lives at start
+	static const int INITIAL_HEALTH = 100; // health at start and after death
 	
 public:
 
@@ -27,6 +30,11 @@ public:
 	int GetLives() const;			// a getter for the lives
 
 	///TODO: You can add setters and getters for data members here (if needed)
+	void SetHealth(int health);		// get health
+	int GetHealth() const;			// get the health
+
+	int GetPlayerNum() const;		// get the player number
+	int GetJustRolled() const; // get last rolled dice number
 
 	// ====== Drawing Functions ======
 
