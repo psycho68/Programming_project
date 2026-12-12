@@ -35,6 +35,7 @@ public:
 
 	int GetPlayerNum() const;		// get the player number
 	int GetJustRolled() const; // get last rolled dice number
+	bool IsDead() const;			// true if the player has no lives left so we can make him stop play
 
 	// ====== Drawing Functions ======
 
@@ -46,6 +47,9 @@ public:
 
 	void Move(Grid * pGrid, int diceNumber);	// Moves the Player with the passed diceNumber 
 	                                            // and Applies the card's effect (if any) of the destination cell 
+	void Kill(Grid* pGrid); //kills a player
+
+	void Reset(); // resets everything to initial (lives, health etc.)
 	
 	void AppendPlayerInfo(string & playersInfo) const; // Appends player's info to the input string, 
 	                                                   // for example: P0(health, lives)
