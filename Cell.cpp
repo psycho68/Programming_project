@@ -16,6 +16,11 @@ Cell::Cell(int v, int h) : position(v, h)
 	pCard = NULL;
 }
 
+Cell::~Cell()
+{
+	if (pCard != NULL)
+	delete pCard; // deletes card or in other words makes cell have no card
+}
 
 // ======= Setters and Getters Functions ======= 
 

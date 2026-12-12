@@ -12,7 +12,7 @@ class Player
 
 	int lives;	     	   // current number of player lives
 	int health;		       // current value of player's health
-	int justRolledDiceNum; // the current dice number which is just rolled by the player
+	int justRolled; // the current dice number which is just rolled by the player
 
 	static const int INITIAL_LIVES = 3;    // lives at start
 	static const int INITIAL_HEALTH = 100; // health at start and after death

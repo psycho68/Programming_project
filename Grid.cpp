@@ -119,6 +119,18 @@ void Grid::AdvanceCurrentPlayer()
 	currPlayerNumber = (currPlayerNumber + 1) % MaxPlayerCount; // this generates value from 0 to MaxPlayerCount - 1 (0 to 3)
 }
 
+void Grid::ResetGame()
+{
+	// Only resets the Grid
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
+		playerList[i]->Reset();
+		UpdatePlayerCell(playerList[i], CellPosition(1)); // puts all players in first cell again
+
+		currPlayerNumber = 0;
+		endGame = false;
+	}
+}
 // ========= Other Getters =========
 
 
@@ -127,6 +139,17 @@ Player * Grid::GetCurrentPlayer() const
 	return playerList[currPlayerNumber];
 }
 
+Player* Grid::GetOtherPlayer(const CellPosition& pos, const Player* pExcluded) const
+{
+	Cell* pCell = cellList[pos.VCell()][pos.HCell()];
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
+		if (playerList[i] != pExcluded && playerList[i]->GetCell() == pCell)
+			return playerList[i];
+	}// checks every players cells 
+	// basta3melo fel checking to kill players :)
+	return NULL;
+}
 // ========= User Interface Functions =========
 
 
