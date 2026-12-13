@@ -411,6 +411,8 @@ void Output::DrawPlayer(const CellPosition& cellPos, int playerNum, color player
 
 Output::~Output()
 {
-	// deallocating the window object
+	
+	pWind->SetWaitClose(false);// deallocating the window object
+	
 	delete pWind;
 }
