@@ -43,10 +43,38 @@ void RollDiceAction::PlayTurn(int diceNumber)
 	}
 
 	
-	pGrid->AdvanceCurrentPlayer();
-	for (int i = 0; i < MaxPlayerCount && pGrid->GetCurrentPlayer()->IsDead(); i++)
+	int aliveCount = 0;
+	Player* pNext = NULL;  // the next player
+	Player* pCurr= NULL;   // current
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
 		pGrid->AdvanceCurrentPlayer();
-	// go to next turn without dead players
+		Player* pPlayer = pGrid->GetCurrentPlayer();
+		if (!pPlayer->IsDead())
+		{
+			aliveCount++;
+			pCurr = pPlayer;
+			if (pNext == NULL)
+				pNext = pPlayer;
+		}
+	}
+
+	// 5- If only one player remains alive, the game ends and he wins
+	if (aliveCount <= 1)
+	{
+		pGrid->SetEndGame(true);
+		if (pCurr != NULL)
+		{
+			while (pGrid->GetCurrentPlayer() != pCurr) // make the winner the current player
+				pGrid->AdvanceCurrentPlayer();
+			pGrid->PrintErrorMessage("Player " + to_string(pCurr->GetPlayerNum()) + " is the last player alive and wins! Click to continue ...");
+		}
+		return;
+	}
+
+	// 6- Otherwise hand the turn to the next alive player
+	while (pGrid->GetCurrentPlayer() != pNext)
+		pGrid->AdvanceCurrentPlayer();
 }
 
 void RollDiceAction::Execute()
