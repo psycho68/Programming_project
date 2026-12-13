@@ -59,7 +59,7 @@ void RollDiceAction::PlayTurn(int diceNumber)
 		}
 	}
 
-	// 5- If only one player remains alive, the game ends and he wins
+	//If only one player remains alive he wins
 	if (aliveCount <= 1)
 	{
 		pGrid->SetEndGame(true);
@@ -71,8 +71,6 @@ void RollDiceAction::PlayTurn(int diceNumber)
 		}
 		return;
 	}
-
-	// 6- Otherwise hand the turn to the next alive player
 	while (pGrid->GetCurrentPlayer() != pNext)
 		pGrid->AdvanceCurrentPlayer();
 }

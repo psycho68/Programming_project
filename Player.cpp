@@ -139,6 +139,8 @@ void Player::Kill(Grid* pGrid)
 	SetHealth(INITIAL_HEALTH); //resets health
 
 	pGrid->UpdatePlayerCell(this, CellPosition(1)); // returns to cell 1
+	if (lives == 0) {
+	}
 }
 
 void Player::Reset()
