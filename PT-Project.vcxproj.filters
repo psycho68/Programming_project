@@ -187,7 +187,7 @@
     <ClCompile Include="NewGameAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="SwitchToDesignAction.cpp">
+    <ClCompile Include="SwitchToDesignModeAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="SwitchToPlayModeAction.cpp">
@@ -307,7 +307,7 @@
     <ClInclude Include="NewGameAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="SwitchToDesignAction.h">
+    <ClInclude Include="SwitchToDesignModeAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="SwitchToPlayModeAction.h">

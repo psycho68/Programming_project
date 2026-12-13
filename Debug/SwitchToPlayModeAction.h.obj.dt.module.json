@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\SwitchToPlayModeAction.obj",
+            "outputs": [
+                ".\\Debug\\SwitchToPlayModeAction.h.obj.dt.module.json",
+                ".\\Debug\\SwitchToPlayModeAction.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

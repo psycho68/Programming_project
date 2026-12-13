@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\AddCardAction.obj",
+            "outputs": [
+                ".\\Debug\\AddCardAction.h.obj.dt.module.json",
+                ".\\Debug\\AddCardAction.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
