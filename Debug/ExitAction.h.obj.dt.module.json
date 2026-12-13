@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\ExitAction.obj",
+            "outputs": [
+                ".\\Debug\\ExitAction.h.obj.dt.module.json",
+                ".\\Debug\\ExitAction.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

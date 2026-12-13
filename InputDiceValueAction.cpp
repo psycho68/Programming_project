@@ -6,12 +6,11 @@ InputDiceValueAction::InputDiceValueAction(ApplicationManager* pApp) : RollDiceA
 {
 }
 
-void InputDiceValueAction::ReadDiceValue()
+void InputDiceValueAction:: ReadActionParameters()
 {
 	Grid* pGrid = pManager->GetGrid();
 	Input* pInput = pGrid->GetInput();
 	Output* pOutput = pGrid->GetOutput();
-
 	pOutput->PrintMessage("Enter the dice value (1 to 6): ");
 	diceValue = pInput->GetInteger(pOutput);
 	pOutput->ClearStatusBar();
@@ -19,7 +18,7 @@ void InputDiceValueAction::ReadDiceValue()
 
 void InputDiceValueAction::Execute()
 {
-	ReadDiceValue();
+	ReadActionParameters();
 	if (GameAlreadyEnded())
 		return;
 	if (diceValue < 1 || diceValue > 6)

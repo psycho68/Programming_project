@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\SwitchToDesignModeAction.obj",
+            "outputs": [
+                ".\\Debug\\SwitchToDesignModeAction.h.obj.dt.module.json",
+                ".\\Debug\\SwitchToDesignModeAction.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

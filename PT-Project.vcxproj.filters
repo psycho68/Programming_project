@@ -193,6 +193,9 @@
     <ClCompile Include="SwitchToPlayModeAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
+    <ClCompile Include="ExitAction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -311,6 +314,9 @@
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="SwitchToPlayModeAction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="ExitAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
   </ItemGroup>
