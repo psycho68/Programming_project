@@ -105,7 +105,6 @@ void Player::Move(Grid * pGrid, int diceNumber)
 	justRolled = diceNumber;
 	//set the new rolled number
 	// 1- Set the justRolledDiceNum with the passed diceNumber, this data is used in some cards
-	CellPosition position = pCell->GetCellPosition();
 	// 2- Get the player current cell position, say "position", and add to it the diceNumber to update it with the new position
 	//    Using the appropriate function of CellPosition class
 	CellPosition pos = pCell->GetCellPosition();
@@ -116,9 +115,9 @@ void Player::Move(Grid * pGrid, int diceNumber)
 		return; // if dice goes past the end cell then nothing to update
 	// 3- Use pGrid->UpdatePlayerCell() func to Update player's cell POINTER (pCell) with the cell in the passed "position" (the updated one)
 	// the importance of this function is that it Updates the pCell pointer of the player and Draws it in the new position
-	pGrid->UpdatePlayerCell(this, position);
+	pGrid->UpdatePlayerCell(this, pos);
 	// 4- If the destination cell of the move contains another existing player, kill the existing player (Collision Rule)
-	Player* pO = pGrid->GetOtherPlayer(position, this);
+	Player* pO = pGrid->GetOtherPlayer(pos, this);
 	if (pO != NULL)
 		pO->Kill(pGrid);
 	// 5- Apply() the card of the reached destination cell (if any)

@@ -1,12 +1,3 @@
 ﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
-  SwitchToPlayModeAction.cpp
-  SwitchToDesignModeAction.cpp
-  RollDiceAction.cpp
-  NewGameAction.cpp
-  InputDiceValueAction.cpp
-  ExitAction.cpp
-  ApplicationManager.cpp
-  AddCardAction.cpp
-  Generating Code...
-Action.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/SAFESEH' specification
+  Player.cpp
   PT-Project.vcxproj -> C:\Phase2_Code\Phase_2\Debug\PT Project.exe
