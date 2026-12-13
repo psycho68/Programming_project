@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\SwitchToPlay.obj",
+            "outputs": [
+                ".\\Debug\\SwitchToPlay.cpp.obj.dt.module.json",
+                ".\\Debug\\SwitchToPlay.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -184,13 +184,13 @@
     <ClCompile Include="InputDiceValueAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="NewGame.cpp">
+    <ClCompile Include="NewGameAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="SwitchToDesign.cpp">
+    <ClCompile Include="SwitchToDesignAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="SwitchToPlay.cpp">
+    <ClCompile Include="SwitchToPlayModeAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
   </ItemGroup>
@@ -304,13 +304,13 @@
     <ClInclude Include="InputDiceValueAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="NewGame.h">
+    <ClInclude Include="NewGameAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="SwitchToDesign.h">
+    <ClInclude Include="SwitchToDesignAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="SwitchToPlay.h">
+    <ClInclude Include="SwitchToPlayModeAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\phase2_code\\phase_2\\switchtoplay.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\phase2_code\\phase_2\\switchtoplay.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
