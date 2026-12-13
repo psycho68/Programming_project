@@ -175,11 +175,14 @@
     <ClCompile Include="Grid.cpp" />
     <ClCompile Include="Input.cpp" />
     <ClCompile Include="InputDiceValueAction.cpp" />
+    <ClCompile Include="NewGame.cpp" />
     <ClCompile Include="NormalCard.cpp" />
     <ClCompile Include="Output.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="RollDiceAction.cpp" />
+    <ClCompile Include="SwitchToDesign.cpp" />
+    <ClCompile Include="SwitchToPlay.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Action.h" />
@@ -214,10 +217,13 @@
     <ClInclude Include="Grid.h" />
     <ClInclude Include="Input.h" />
     <ClInclude Include="InputDiceValueAction.h" />
+    <ClInclude Include="NewGame.h" />
     <ClInclude Include="NormalCard.h" />
     <ClInclude Include="Output.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="RollDiceAction.h" />
+    <ClInclude Include="SwitchToDesign.h" />
+    <ClInclude Include="SwitchToPlay.h" />
     <ClInclude Include="UI_Info.h" />
   </ItemGroup>
   <ItemGroup>

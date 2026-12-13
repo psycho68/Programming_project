@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\SwitchToDesign.obj",
+            "outputs": [
+                ".\\Debug\\SwitchToDesign.h.obj.dt.module.json",
+                ".\\Debug\\SwitchToDesign.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

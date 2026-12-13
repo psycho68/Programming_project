@@ -30,7 +30,6 @@ void InputDiceValueAction::Execute()
 	PlayTurn(diceValue);
 }
 
-//per1
 InputDiceValueAction::~InputDiceValueAction()
 {
 }

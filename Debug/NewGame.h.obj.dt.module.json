@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\NewGame.obj",
+            "outputs": [
+                ".\\Debug\\NewGame.h.obj.dt.module.json",
+                ".\\Debug\\NewGame.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
