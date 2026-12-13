@@ -3,6 +3,11 @@
 #include "Grid.h"
 #include "AddCardAction.h"
 #include "RollDiceAction.h"
+#include "InputDiceValueAction.h"
+#include "NewGameAction.h"
+#include "SwitchToPlayModeAction.h"
+#include "SwitchToDesignModeAction.h"
+#include "ExitAction.h"
 
 ///TODO: Add #include for all action types
 
@@ -62,23 +67,28 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 		break;
 
 	case EXIT:
+		pAct = new ExitAction(this);
 		break;
 
 	case TO_PLAY_MODE:
-		pOutput->CreatePlayModeToolBar(); // temporary till you made its action class (CHANGE THIS LATTER)
+		pAct = new SwitchToPlayModeAction(this);
 		break;
 
 	case ROLL_DICE:
-		// create an object of RollDiceAction here
 		pAct = new RollDiceAction(this);
 		break;
 
 	case TO_DESIGN_MODE:
-		pOutput->CreateDesignModeToolBar(); // temporary till you made its action class (CHANGE THIS LATTER)
+		pAct = new SwitchToDesignModeAction(this);
 		break;
 
-		
+	case INPUT_DICE_VALUE:
+		pAct = new InputDiceValueAction(this);
+		break;
 
+	case NEW_GAME:
+		pAct = new NewGameAction(this);
+		break;
 		///TODO: Add a case for EACH Action type in the Design mode or Play mode
 
 
