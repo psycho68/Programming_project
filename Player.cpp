@@ -140,6 +140,7 @@ void Player::Kill(Grid* pGrid)
 
 	pGrid->UpdatePlayerCell(this, CellPosition(1)); // returns to cell 1
 	if (lives == 0) {
+	
 	}
 }
 
