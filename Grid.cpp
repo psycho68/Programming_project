@@ -126,10 +126,9 @@ void Grid::ResetGame()
 	{
 		playerList[i]->Reset();
 		UpdatePlayerCell(playerList[i], CellPosition(1)); // puts all players in first cell again
-
-		currPlayerNumber = 0;
-		endGame = false;
 	}
+	currPlayerNumber = 0;
+	endGame = false;
 }
 // ========= Other Getters =========
 
