@@ -17,6 +17,9 @@ bool Card_KNG::inrange(const CellPosition& cellPos) const
 
 	return false;   
 }
+void Card_KNG::Apply(Grid* pGrid, Player* pPlayer) {
+
+}
 Card_KNG::~Card_KNG()
 {
 }
