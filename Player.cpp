@@ -135,13 +135,13 @@ void Player::Kill(Grid* pGrid)
 {
 
 	SetLives(lives - 1); //remove life
-
 	SetHealth(INITIAL_HEALTH); //resets health
-
-	pGrid->UpdatePlayerCell(this, CellPosition(1)); // returns to cell 1
-	if (lives == 0) {
-	
+	if (IsDead())
+	{
+		ClearDrawing(pGrid->GetOutput()); // make him invisible if dead
+		return;
 	}
+	pGrid->UpdatePlayerCell(this, CellPosition(1)); // returns to cell 1
 }
 
 void Player::Reset()
