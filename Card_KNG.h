@@ -1,0 +1,11 @@
+#pragma once
+
+#include "ChessCard.h"
+class Card_KNG : public ChessCard
+{
+public:
+	Card_KNG(const CellPosition& pos);
+	virtual bool inrange(const CellPosition & cellPos) const;
+	virtual void Apply(Grid* pGrid, Player* pPlayer);
+	virtual ~Card_KNG(); // A Virtual Destructor
+};

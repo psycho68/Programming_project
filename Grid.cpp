@@ -14,7 +14,7 @@ Grid::Grid(Input * pInput, Output * pOutput) : pInput(pInput), pOutput(pOutput) 
 			cellList[i][j] = new Cell(i, j);
 		}
 	}
-
+	
 	// Allocate thePlayer Objects of the playerList
 	for (int i = 0; i < MaxPlayerCount; i++) 
 	{

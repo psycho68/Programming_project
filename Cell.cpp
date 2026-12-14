@@ -8,11 +8,13 @@ Cell::Cell(const CellPosition & pos) : position(pos)
 {
 	// initializes the data members (position & pCard)
 	pCard = NULL;
+	highlighted = false;
 }
 
 Cell::Cell(int v, int h) : position(v, h)
 {
 	// initializes the data members (position & pCard)
+	highlighted = false;
 	pCard = NULL;
 }
 
@@ -43,7 +45,10 @@ Card * Cell::GetCard() const
 {
 	return pCard;
 }
-
+void Cell::SetHighlighted(bool h)
+{
+	highlighted = h;
+}
 
 // ======= Drawing Functions ======= 
 
