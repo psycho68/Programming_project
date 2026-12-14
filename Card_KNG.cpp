@@ -3,7 +3,20 @@ Card_KNG::Card_KNG(const CellPosition& pos) :ChessCard(pos)
 {
 	cardCode = "KNG";
 }
+
+bool Card_KNG::inrange(const CellPosition& cellPos) const
+{
+	int rowDiff = cellPos.VCell() - position.VCell();   
+	int colDiff = cellPos.HCell() - position.HCell();  
+
+	if (rowDiff == 0 && colDiff == 0) 
+		return false;
+
+	if ((rowDiff >= -1 && rowDiff <= 1) && (colDiff >= -1 && colDiff <= 1))   // touching cell (8 directions)
+		return true;
+
+	return false;   
+}
 Card_KNG::~Card_KNG()
 {
-
 }
