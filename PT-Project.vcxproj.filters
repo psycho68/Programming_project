@@ -199,17 +199,21 @@
     <ClCompile Include="Card_KNG.cpp">
       <Filter>GameObjects\Cards</Filter>
     </ClCompile>
-    <ClCompile Include="Card_Qun.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="Copycardaction.cpp" />
-    <ClCompile Include="Deletecardaction.cpp" />
-    <ClCompile Include="Pastecardaction.cpp" />
-    <ClCompile Include="Selectcardaction.cpp" />
     <ClCompile Include="Card_ROK.cpp">
       <Filter>GameObjects\Cards</Filter>
     </ClCompile>
-    <ClCompile Include="Card_NYT.cpp" />
+    <ClCompile Include="Deletecardaction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="Copycardaction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="Pastecardaction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="Selectcardaction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -336,17 +340,21 @@
     <ClInclude Include="Card_KNG.h">
       <Filter>GameObjects\Cards</Filter>
     </ClInclude>
-    <ClInclude Include="Card_Qun.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="Copycardaction.h" />
-    <ClInclude Include="Deletecardaction.h" />
-    <ClInclude Include="Pastecardaction.h" />
-    <ClInclude Include="Selectcardaction.h" />
     <ClInclude Include="Card_ROK.h">
       <Filter>GameObjects\Cards</Filter>
     </ClInclude>
-    <ClInclude Include="Card_NYT.h" />
+    <ClInclude Include="Pastecardaction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="Selectcardaction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="Copycardaction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="Deletecardaction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
