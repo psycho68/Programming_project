@@ -27,6 +27,7 @@ void Player::SetLives(int lives)
 {
 	// Make any needed validations
 	if (lives < 0) {lives = 0;}
+	if (lives > INITIAL_LIVES) { lives = INITIAL_LIVES; }
 	this->lives = lives;
 }
 
@@ -38,6 +39,7 @@ void Player::SetHealth(int health)
 {
 	if (health < 0)
 	{health = 0;}
+	if (health > INITIAL_HEALTH) { health = INITIAL_HEALTH; }
 	this->health = health;
 }
 

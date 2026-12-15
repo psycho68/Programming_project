@@ -1,0 +1,145 @@
+c:\actual_project\debug\pt project.bsc
+c:\actual_project\debug\vc145.pdb
+c:\actual_project\debug\vc145.idb
+c:\actual_project\debug\switchtoplaymodeaction.sbr
+c:\actual_project\debug\switchtodesignmodeaction.sbr
+c:\actual_project\debug\selectcardaction.sbr
+c:\actual_project\debug\rolldiceaction.sbr
+c:\actual_project\debug\main.sbr
+c:\actual_project\debug\player.sbr
+c:\actual_project\debug\pastecardaction.sbr
+c:\actual_project\debug\output.sbr
+c:\actual_project\debug\normalcard.sbr
+c:\actual_project\debug\newgameaction.sbr
+c:\actual_project\debug\inputdicevalueaction.sbr
+c:\actual_project\debug\input.sbr
+c:\actual_project\debug\grid.sbr
+c:\actual_project\debug\exitaction.sbr
+c:\actual_project\debug\deletecardaction.sbr
+c:\actual_project\debug\copycardaction.sbr
+c:\actual_project\debug\windowinput.sbr
+c:\actual_project\debug\mousequeue.sbr
+c:\actual_project\debug\keyqueue.sbr
+c:\actual_project\debug\image.sbr
+c:\actual_project\debug\image.obj
+c:\actual_project\debug\keyqueue.obj
+c:\actual_project\debug\mousequeue.obj
+c:\actual_project\debug\windowinput.obj
+c:\actual_project\debug\copycardaction.obj
+c:\actual_project\debug\deletecardaction.obj
+c:\actual_project\debug\exitaction.obj
+c:\actual_project\debug\grid.obj
+c:\actual_project\debug\input.obj
+c:\actual_project\debug\inputdicevalueaction.obj
+c:\actual_project\debug\newgameaction.obj
+c:\actual_project\debug\normalcard.obj
+c:\actual_project\debug\output.obj
+c:\actual_project\debug\pastecardaction.obj
+c:\actual_project\debug\player.obj
+c:\actual_project\debug\main.obj
+c:\actual_project\debug\rolldiceaction.obj
+c:\actual_project\debug\selectcardaction.obj
+c:\actual_project\debug\switchtodesignmodeaction.obj
+c:\actual_project\debug\switchtoplaymodeaction.obj
+c:\actual_project\debug\colors.sbr
+c:\actual_project\debug\cmugraphics.sbr
+c:\actual_project\debug\auxil.sbr
+c:\actual_project\debug\chesscard.sbr
+c:\actual_project\debug\cellposition.sbr
+c:\actual_project\debug\cell.sbr
+c:\actual_project\debug\card_rok.sbr
+c:\actual_project\debug\card_qun.sbr
+c:\actual_project\debug\card_ldr.sbr
+c:\actual_project\debug\card_kng.sbr
+c:\actual_project\debug\card.sbr
+c:\actual_project\debug\applicationmanager.sbr
+c:\actual_project\debug\addcardaction.sbr
+c:\actual_project\debug\action.sbr
+c:\actual_project\debug\action.obj
+c:\actual_project\debug\applicationmanager.obj
+c:\actual_project\debug\card.obj
+c:\actual_project\debug\card_kng.obj
+c:\actual_project\debug\card_ldr.obj
+c:\actual_project\debug\card_qun.obj
+c:\actual_project\debug\card_rok.obj
+c:\actual_project\debug\cell.obj
+c:\actual_project\debug\cellposition.obj
+c:\actual_project\debug\chesscard.obj
+c:\actual_project\debug\auxil.obj
+c:\actual_project\debug\cmugraphics.obj
+c:\actual_project\debug\colors.obj
+c:\actual_project\debug\addcardaction.obj
+c:\actual_project\debug\jutils.sbr
+c:\actual_project\debug\jquant2.sbr
+c:\actual_project\debug\jquant1.sbr
+c:\actual_project\debug\jmemnobs.sbr
+c:\actual_project\debug\jmemmgr.sbr
+c:\actual_project\debug\jidctred.sbr
+c:\actual_project\debug\jidctint.sbr
+c:\actual_project\debug\jidctfst.sbr
+c:\actual_project\debug\jidctflt.sbr
+c:\actual_project\debug\jerror.sbr
+c:\actual_project\debug\jdtrans.sbr
+c:\actual_project\debug\jdsample.sbr
+c:\actual_project\debug\jdpostct.sbr
+c:\actual_project\debug\jdphuff.sbr
+c:\actual_project\debug\jdmerge.sbr
+c:\actual_project\debug\jdmaster.sbr
+c:\actual_project\debug\jdmarker.sbr
+c:\actual_project\debug\jdmainct.sbr
+c:\actual_project\debug\jdinput.sbr
+c:\actual_project\debug\jdhuff.sbr
+c:\actual_project\debug\jdhuff.obj
+c:\actual_project\debug\jdinput.obj
+c:\actual_project\debug\jdmainct.obj
+c:\actual_project\debug\jdmarker.obj
+c:\actual_project\debug\jdmaster.obj
+c:\actual_project\debug\jdmerge.obj
+c:\actual_project\debug\jdphuff.obj
+c:\actual_project\debug\jdpostct.obj
+c:\actual_project\debug\jdsample.obj
+c:\actual_project\debug\jdtrans.obj
+c:\actual_project\debug\jerror.obj
+c:\actual_project\debug\jidctflt.obj
+c:\actual_project\debug\jidctfst.obj
+c:\actual_project\debug\jidctint.obj
+c:\actual_project\debug\jidctred.obj
+c:\actual_project\debug\jmemmgr.obj
+c:\actual_project\debug\jmemnobs.obj
+c:\actual_project\debug\jquant1.obj
+c:\actual_project\debug\jquant2.obj
+c:\actual_project\debug\jutils.obj
+c:\actual_project\debug\jddctmgr.sbr
+c:\actual_project\debug\jdcolor.sbr
+c:\actual_project\debug\jdcoefct.sbr
+c:\actual_project\debug\jdatasrc.sbr
+c:\actual_project\debug\jdapistd.sbr
+c:\actual_project\debug\jdapimin.sbr
+c:\actual_project\debug\jcparam.sbr
+c:\actual_project\debug\jcomapi.sbr
+c:\actual_project\debug\jpegload.sbr
+c:\actual_project\debug\jpegload.obj
+c:\actual_project\debug\jcomapi.obj
+c:\actual_project\debug\jcparam.obj
+c:\actual_project\debug\jdapimin.obj
+c:\actual_project\debug\jdapistd.obj
+c:\actual_project\debug\jdatasrc.obj
+c:\actual_project\debug\jdcoefct.obj
+c:\actual_project\debug\jdcolor.obj
+c:\actual_project\debug\jddctmgr.obj
+c:\actual_project\debug\card_nyt.sbr
+c:\actual_project\debug\card_nyt.obj
+c:\actual_project\debug\pt project.exe
+c:\actual_project\debug\pt project.pdb
+c:\actual_project\debug\pt project.ilk
+c:\actual_project\debug\pt project.tlog\bscmake.command.1.tlog
+c:\actual_project\debug\pt project.tlog\bscmake.read.1.tlog
+c:\actual_project\debug\pt project.tlog\bscmake.write.1.tlog
+c:\actual_project\debug\pt project.tlog\cl.command.1.tlog
+c:\actual_project\debug\pt project.tlog\cl.items.tlog
+c:\actual_project\debug\pt project.tlog\cl.read.1.tlog
+c:\actual_project\debug\pt project.tlog\cl.write.1.tlog
+c:\actual_project\debug\pt project.tlog\link.command.1.tlog
+c:\actual_project\debug\pt project.tlog\link.read.1.tlog
+c:\actual_project\debug\pt project.tlog\link.secondary.1.tlog
+c:\actual_project\debug\pt project.tlog\link.write.1.tlog

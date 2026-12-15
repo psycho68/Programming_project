@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <Filter Include="CMUgraphicsLib">
@@ -30,331 +30,121 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="CMUgraphicsLib\auxil.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\CMUgraphics.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\image.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpegload.c">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\keyqueue.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\mousequeue.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\windowinput.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jcomapi.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jcparam.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdapimin.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdapistd.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdatasrc.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdcoefct.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdcolor.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jddctmgr.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdhuff.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdinput.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdmainct.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdmarker.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdmaster.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdmerge.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdphuff.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdpostct.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdsample.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jdtrans.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jerror.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jidctflt.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jidctfst.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jidctint.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jidctred.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jmemmgr.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jmemnobs.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jquant1.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jquant2.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\jpeg\jutils.c">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClCompile>
-    <ClCompile Include="CMUgraphicsLib\colors.cpp">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClCompile>
-    <ClCompile Include="Player.cpp">
-      <Filter>Player</Filter>
-    </ClCompile>
-    <ClCompile Include="ApplicationManager.cpp">
-      <Filter>ApplicationManager</Filter>
-    </ClCompile>
-    <ClCompile Include="Action.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib\auxil.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\CMUgraphics.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\colors.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\image.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpegload.c"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\keyqueue.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\mousequeue.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\windowinput.cpp"><Filter>CMUgraphicsLib</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jcomapi.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jcparam.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdapimin.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdapistd.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdatasrc.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdcoefct.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdcolor.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jddctmgr.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdhuff.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdinput.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdmainct.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdmarker.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdmaster.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdmerge.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdphuff.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdpostct.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdsample.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jdtrans.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jerror.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jidctflt.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jidctfst.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jidctint.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jidctred.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jmemmgr.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jmemnobs.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jquant1.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jquant2.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
+    <ClCompile Include="CMUgraphicsLib\jpeg\jutils.c"><Filter>CMUgraphicsLib\JPEG</Filter></ClCompile>
     <ClCompile Include="Main.cpp" />
-    <ClCompile Include="Card.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="AddCardAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="Grid.cpp">
-      <Filter>Grid</Filter>
-    </ClCompile>
-    <ClCompile Include="Cell.cpp">
-      <Filter>Grid</Filter>
-    </ClCompile>
-    <ClCompile Include="RollDiceAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="CellPosition.cpp">
-      <Filter>GUIClasses</Filter>
-    </ClCompile>
-    <ClCompile Include="Input.cpp">
-      <Filter>GUIClasses</Filter>
-    </ClCompile>
-    <ClCompile Include="Output.cpp">
-      <Filter>GUIClasses</Filter>
-    </ClCompile>
-    <ClCompile Include="NormalCard.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="Card_LDR.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="ChessCard.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="InputDiceValueAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="NewGameAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="SwitchToDesignModeAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="SwitchToPlayModeAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="ExitAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="Card_KNG.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="Card_ROK.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
-    <ClCompile Include="Deletecardaction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="Copycardaction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="Pastecardaction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
-    <ClCompile Include="Selectcardaction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
+    <ClCompile Include="ApplicationManager.cpp"><Filter>ApplicationManager</Filter></ClCompile>
+    <ClCompile Include="Player.cpp"><Filter>Player</Filter></ClCompile>
+    <ClCompile Include="Grid.cpp"><Filter>Grid</Filter></ClCompile>
+    <ClCompile Include="Cell.cpp"><Filter>Grid</Filter></ClCompile>
+    <ClCompile Include="CellPosition.cpp"><Filter>GUIClasses</Filter></ClCompile>
+    <ClCompile Include="Input.cpp"><Filter>GUIClasses</Filter></ClCompile>
+    <ClCompile Include="Output.cpp"><Filter>GUIClasses</Filter></ClCompile>
+    <ClCompile Include="Action.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="AddCardAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="RollDiceAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="InputDiceValueAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="NewGameAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="SwitchToDesignModeAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="SwitchToPlayModeAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="ExitAction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="Selectcardaction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="Copycardaction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="Pastecardaction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="Deletecardaction.cpp"><Filter>Actions</Filter></ClCompile>
+    <ClCompile Include="Card.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="NormalCard.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="ChessCard.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="Card_LDR.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="Card_KNG.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="Card_Qun.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="Card_ROK.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
+    <ClCompile Include="Card_NYT.cpp"><Filter>GameObjects\Cards</Filter></ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="CMUgraphicsLib\auxil.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\CMUgraphics.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\colors.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\error.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\image.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpegload.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\keyqueue.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\mousequeue.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\version.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\windowinput.h">
-      <Filter>CMUgraphicsLib</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jconfig.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jdct.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jdhuff.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jerror.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jinclude.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jmemsys.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jmorecfg.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jpegint.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jpeglib.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="CMUgraphicsLib\jpeg\jversion.h">
-      <Filter>CMUgraphicsLib\JPEG</Filter>
-    </ClInclude>
-    <ClInclude Include="Player.h">
-      <Filter>Player</Filter>
-    </ClInclude>
-    <ClInclude Include="ApplicationManager.h">
-      <Filter>ApplicationManager</Filter>
-    </ClInclude>
-    <ClInclude Include="Action.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="Card.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="AddCardAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="Grid.h">
-      <Filter>Grid</Filter>
-    </ClInclude>
-    <ClInclude Include="Cell.h">
-      <Filter>Grid</Filter>
-    </ClInclude>
-    <ClInclude Include="RollDiceAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="CellPosition.h">
-      <Filter>GUIClasses</Filter>
-    </ClInclude>
-    <ClInclude Include="Input.h">
-      <Filter>GUIClasses</Filter>
-    </ClInclude>
-    <ClInclude Include="Output.h">
-      <Filter>GUIClasses</Filter>
-    </ClInclude>
-    <ClInclude Include="UI_Info.h">
-      <Filter>GUIClasses</Filter>
-    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib\auxil.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\CMUgraphics.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\colors.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\error.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\image.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpegload.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\keyqueue.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\mousequeue.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\version.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\windowinput.h"><Filter>CMUgraphicsLib</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jconfig.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jdct.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jdhuff.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jerror.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jinclude.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jmemsys.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jmorecfg.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jpegint.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jpeglib.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
+    <ClInclude Include="CMUgraphicsLib\jpeg\jversion.h"><Filter>CMUgraphicsLib\JPEG</Filter></ClInclude>
     <ClInclude Include="DEFS.h" />
-    <ClInclude Include="NormalCard.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="Card_LDR.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="ChessCard.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="InputDiceValueAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="NewGameAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="SwitchToDesignModeAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="SwitchToPlayModeAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="ExitAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="Card_KNG.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="Card_ROK.h">
-      <Filter>GameObjects\Cards</Filter>
-    </ClInclude>
-    <ClInclude Include="Pastecardaction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="Selectcardaction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="Copycardaction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
-    <ClInclude Include="Deletecardaction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
+    <ClInclude Include="ApplicationManager.h"><Filter>ApplicationManager</Filter></ClInclude>
+    <ClInclude Include="Player.h"><Filter>Player</Filter></ClInclude>
+    <ClInclude Include="Grid.h"><Filter>Grid</Filter></ClInclude>
+    <ClInclude Include="Cell.h"><Filter>Grid</Filter></ClInclude>
+    <ClInclude Include="CellPosition.h"><Filter>GUIClasses</Filter></ClInclude>
+    <ClInclude Include="Input.h"><Filter>GUIClasses</Filter></ClInclude>
+    <ClInclude Include="Output.h"><Filter>GUIClasses</Filter></ClInclude>
+    <ClInclude Include="UI_Info.h"><Filter>GUIClasses</Filter></ClInclude>
+    <ClInclude Include="Action.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="AddCardAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="RollDiceAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="InputDiceValueAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="NewGameAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="SwitchToDesignModeAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="SwitchToPlayModeAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="ExitAction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="Selectcardaction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="Copycardaction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="Pastecardaction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="Deletecardaction.h"><Filter>Actions</Filter></ClInclude>
+    <ClInclude Include="Card.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="NormalCard.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="ChessCard.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="Card_LDR.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="Card_KNG.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="Card_Qun.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="Card_ROK.h"><Filter>GameObjects\Cards</Filter></ClInclude>
+    <ClInclude Include="Card_NYT.h"><Filter>GameObjects\Cards</Filter></ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
