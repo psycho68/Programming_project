@@ -1,5 +1,4 @@
 #include "ApplicationManager.h"
-
 #include "Grid.h"
 #include "AddCardAction.h"
 #include "RollDiceAction.h"

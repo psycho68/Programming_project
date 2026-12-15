@@ -49,6 +49,7 @@ c:\actual_project\debug\cellposition.sbr
 c:\actual_project\debug\cell.sbr
 c:\actual_project\debug\card_rok.sbr
 c:\actual_project\debug\card_qun.sbr
+c:\actual_project\debug\card_nyt.sbr
 c:\actual_project\debug\card_ldr.sbr
 c:\actual_project\debug\card_kng.sbr
 c:\actual_project\debug\card.sbr
@@ -60,6 +61,7 @@ c:\actual_project\debug\applicationmanager.obj
 c:\actual_project\debug\card.obj
 c:\actual_project\debug\card_kng.obj
 c:\actual_project\debug\card_ldr.obj
+c:\actual_project\debug\card_nyt.obj
 c:\actual_project\debug\card_qun.obj
 c:\actual_project\debug\card_rok.obj
 c:\actual_project\debug\cell.obj
@@ -127,19 +129,227 @@ c:\actual_project\debug\jdatasrc.obj
 c:\actual_project\debug\jdcoefct.obj
 c:\actual_project\debug\jdcolor.obj
 c:\actual_project\debug\jddctmgr.obj
-c:\actual_project\debug\card_nyt.sbr
-c:\actual_project\debug\card_nyt.obj
+c:\phase2_code\phase_2\debug\vc145.pdb
+c:\phase2_code\phase_2\debug\vc145.idb
+c:\phase2_code\phase_2\debug\switchtoplaymodeaction.sbr
+c:\phase2_code\phase_2\debug\switchtodesignmodeaction.sbr
+c:\phase2_code\phase_2\debug\selectcardaction.sbr
+c:\phase2_code\phase_2\debug\savegridaction.sbr
+c:\phase2_code\phase_2\debug\rolldiceaction.sbr
+c:\phase2_code\phase_2\debug\main.sbr
+c:\phase2_code\phase_2\debug\player.sbr
+c:\phase2_code\phase_2\debug\pastecardaction.sbr
+c:\phase2_code\phase_2\debug\output.sbr
+c:\phase2_code\phase_2\debug\normalcard.sbr
+c:\phase2_code\phase_2\debug\newgameaction.sbr
+c:\phase2_code\phase_2\debug\inputdicevalueaction.sbr
+c:\phase2_code\phase_2\debug\input.sbr
+c:\phase2_code\phase_2\debug\grid.sbr
+c:\phase2_code\phase_2\debug\exitaction.sbr
+c:\phase2_code\phase_2\debug\deletecardaction.sbr
+c:\phase2_code\phase_2\debug\copycardaction.sbr
+c:\phase2_code\phase_2\debug\windowinput.sbr
+c:\phase2_code\phase_2\debug\mousequeue.sbr
+c:\phase2_code\phase_2\debug\keyqueue.sbr
+\\?\c:\phase2_code\phase_2\debug\keyqueue.obj
+\\?\c:\phase2_code\phase_2\debug\mousequeue.obj
+\\?\c:\phase2_code\phase_2\debug\windowinput.obj
+\\?\c:\phase2_code\phase_2\debug\copycardaction.obj
+\\?\c:\phase2_code\phase_2\debug\deletecardaction.obj
+\\?\c:\phase2_code\phase_2\debug\exitaction.obj
+\\?\c:\phase2_code\phase_2\debug\grid.obj
+\\?\c:\phase2_code\phase_2\debug\input.obj
+\\?\c:\phase2_code\phase_2\debug\inputdicevalueaction.obj
+\\?\c:\phase2_code\phase_2\debug\newgameaction.obj
+\\?\c:\phase2_code\phase_2\debug\normalcard.obj
+\\?\c:\phase2_code\phase_2\debug\output.obj
+\\?\c:\phase2_code\phase_2\debug\pastecardaction.obj
+\\?\c:\phase2_code\phase_2\debug\player.obj
+\\?\c:\phase2_code\phase_2\debug\main.obj
+\\?\c:\phase2_code\phase_2\debug\rolldiceaction.obj
+\\?\c:\phase2_code\phase_2\debug\savegridaction.obj
+\\?\c:\phase2_code\phase_2\debug\selectcardaction.obj
+\\?\c:\phase2_code\phase_2\debug\switchtodesignmodeaction.obj
+\\?\c:\phase2_code\phase_2\debug\switchtoplaymodeaction.obj
+c:\phase2_code\phase_2\debug\image.sbr
+c:\phase2_code\phase_2\debug\colors.sbr
+c:\phase2_code\phase_2\debug\cmugraphics.sbr
+c:\phase2_code\phase_2\debug\auxil.sbr
+c:\phase2_code\phase_2\debug\chesscard.sbr
+c:\phase2_code\phase_2\debug\cellposition.sbr
+c:\phase2_code\phase_2\debug\cell.sbr
+c:\phase2_code\phase_2\debug\card_rok.sbr
+c:\phase2_code\phase_2\debug\card_qun.sbr
+c:\phase2_code\phase_2\debug\card_nyt.sbr
+c:\phase2_code\phase_2\debug\card_ldr.sbr
+c:\phase2_code\phase_2\debug\card_kng.sbr
+c:\phase2_code\phase_2\debug\card.sbr
+c:\phase2_code\phase_2\debug\addcardaction.sbr
+c:\phase2_code\phase_2\debug\action.sbr
+\\?\c:\phase2_code\phase_2\debug\action.obj
+\\?\c:\phase2_code\phase_2\debug\addcardaction.obj
+\\?\c:\phase2_code\phase_2\debug\card.obj
+\\?\c:\phase2_code\phase_2\debug\card_kng.obj
+\\?\c:\phase2_code\phase_2\debug\card_ldr.obj
+\\?\c:\phase2_code\phase_2\debug\card_nyt.obj
+\\?\c:\phase2_code\phase_2\debug\card_qun.obj
+\\?\c:\phase2_code\phase_2\debug\card_rok.obj
+\\?\c:\phase2_code\phase_2\debug\cell.obj
+\\?\c:\phase2_code\phase_2\debug\cellposition.obj
+\\?\c:\phase2_code\phase_2\debug\chesscard.obj
+\\?\c:\phase2_code\phase_2\debug\auxil.obj
+\\?\c:\phase2_code\phase_2\debug\cmugraphics.obj
+\\?\c:\phase2_code\phase_2\debug\colors.obj
+\\?\c:\phase2_code\phase_2\debug\image.obj
+c:\phase2_code\phase_2\debug\shufflecardaction.sbr
+c:\phase2_code\phase_2\debug\movecardaction.sbr
+c:\phase2_code\phase_2\debug\applicationmanager.sbr
+\\?\c:\phase2_code\phase_2\debug\applicationmanager.obj
+\\?\c:\phase2_code\phase_2\debug\movecardaction.obj
+\\?\c:\phase2_code\phase_2\debug\shufflecardaction.obj
+c:\phase2_code\phase_2\debug\jutils.sbr
+c:\phase2_code\phase_2\debug\jquant2.sbr
+c:\phase2_code\phase_2\debug\jquant1.sbr
+c:\phase2_code\phase_2\debug\jmemnobs.sbr
+c:\phase2_code\phase_2\debug\jmemmgr.sbr
+c:\phase2_code\phase_2\debug\jidctred.sbr
+c:\phase2_code\phase_2\debug\jidctint.sbr
+c:\phase2_code\phase_2\debug\jidctfst.sbr
+c:\phase2_code\phase_2\debug\jidctflt.sbr
+c:\phase2_code\phase_2\debug\jerror.sbr
+c:\phase2_code\phase_2\debug\jdtrans.sbr
+c:\phase2_code\phase_2\debug\jdsample.sbr
+c:\phase2_code\phase_2\debug\jdpostct.sbr
+c:\phase2_code\phase_2\debug\jdphuff.sbr
+c:\phase2_code\phase_2\debug\jdmerge.sbr
+c:\phase2_code\phase_2\debug\jdmaster.sbr
+c:\phase2_code\phase_2\debug\jdmarker.sbr
+c:\phase2_code\phase_2\debug\jdmainct.sbr
+c:\phase2_code\phase_2\debug\jdinput.sbr
+c:\phase2_code\phase_2\debug\jdhuff.sbr
+\\?\c:\phase2_code\phase_2\debug\jdhuff.obj
+\\?\c:\phase2_code\phase_2\debug\jdinput.obj
+\\?\c:\phase2_code\phase_2\debug\jdmainct.obj
+\\?\c:\phase2_code\phase_2\debug\jdmarker.obj
+\\?\c:\phase2_code\phase_2\debug\jdmaster.obj
+\\?\c:\phase2_code\phase_2\debug\jdmerge.obj
+\\?\c:\phase2_code\phase_2\debug\jdphuff.obj
+\\?\c:\phase2_code\phase_2\debug\jdpostct.obj
+\\?\c:\phase2_code\phase_2\debug\jdsample.obj
+\\?\c:\phase2_code\phase_2\debug\jdtrans.obj
+\\?\c:\phase2_code\phase_2\debug\jerror.obj
+\\?\c:\phase2_code\phase_2\debug\jidctflt.obj
+\\?\c:\phase2_code\phase_2\debug\jidctfst.obj
+\\?\c:\phase2_code\phase_2\debug\jidctint.obj
+\\?\c:\phase2_code\phase_2\debug\jidctred.obj
+\\?\c:\phase2_code\phase_2\debug\jmemmgr.obj
+\\?\c:\phase2_code\phase_2\debug\jmemnobs.obj
+\\?\c:\phase2_code\phase_2\debug\jquant1.obj
+\\?\c:\phase2_code\phase_2\debug\jquant2.obj
+\\?\c:\phase2_code\phase_2\debug\jutils.obj
+c:\phase2_code\phase_2\debug\jddctmgr.sbr
+c:\phase2_code\phase_2\debug\jdcolor.sbr
+c:\phase2_code\phase_2\debug\jdcoefct.sbr
+c:\phase2_code\phase_2\debug\jdatasrc.sbr
+c:\phase2_code\phase_2\debug\jdapistd.sbr
+c:\phase2_code\phase_2\debug\jdapimin.sbr
+c:\phase2_code\phase_2\debug\jcparam.sbr
+c:\phase2_code\phase_2\debug\jcomapi.sbr
+c:\phase2_code\phase_2\debug\jpegload.sbr
+\\?\c:\phase2_code\phase_2\debug\jpegload.obj
+\\?\c:\phase2_code\phase_2\debug\jcomapi.obj
+\\?\c:\phase2_code\phase_2\debug\jcparam.obj
+\\?\c:\phase2_code\phase_2\debug\jdapimin.obj
+\\?\c:\phase2_code\phase_2\debug\jdapistd.obj
+\\?\c:\phase2_code\phase_2\debug\jdatasrc.obj
+\\?\c:\phase2_code\phase_2\debug\jdcoefct.obj
+\\?\c:\phase2_code\phase_2\debug\jdcolor.obj
+\\?\c:\phase2_code\phase_2\debug\jddctmgr.obj
 c:\actual_project\debug\pt project.exe
 c:\actual_project\debug\pt project.pdb
 c:\actual_project\debug\pt project.ilk
-c:\actual_project\debug\pt project.tlog\bscmake.command.1.tlog
-c:\actual_project\debug\pt project.tlog\bscmake.read.1.tlog
-c:\actual_project\debug\pt project.tlog\bscmake.write.1.tlog
-c:\actual_project\debug\pt project.tlog\cl.command.1.tlog
-c:\actual_project\debug\pt project.tlog\cl.items.tlog
-c:\actual_project\debug\pt project.tlog\cl.read.1.tlog
-c:\actual_project\debug\pt project.tlog\cl.write.1.tlog
-c:\actual_project\debug\pt project.tlog\link.command.1.tlog
-c:\actual_project\debug\pt project.tlog\link.read.1.tlog
-c:\actual_project\debug\pt project.tlog\link.secondary.1.tlog
-c:\actual_project\debug\pt project.tlog\link.write.1.tlog
+c:\phase2_code\phase_2\debug\action.obj
+c:\phase2_code\phase_2\debug\addcardaction.obj
+c:\phase2_code\phase_2\debug\applicationmanager.obj
+c:\phase2_code\phase_2\debug\auxil.obj
+c:\phase2_code\phase_2\debug\card.obj
+c:\phase2_code\phase_2\debug\card_kng.obj
+c:\phase2_code\phase_2\debug\card_ldr.obj
+c:\phase2_code\phase_2\debug\card_nyt.obj
+c:\phase2_code\phase_2\debug\card_qun.obj
+c:\phase2_code\phase_2\debug\card_rok.obj
+c:\phase2_code\phase_2\debug\cell.obj
+c:\phase2_code\phase_2\debug\cellposition.obj
+c:\phase2_code\phase_2\debug\chesscard.obj
+c:\phase2_code\phase_2\debug\cmugraphics.obj
+c:\phase2_code\phase_2\debug\colors.obj
+c:\phase2_code\phase_2\debug\copycardaction.obj
+c:\phase2_code\phase_2\debug\deletecardaction.obj
+c:\phase2_code\phase_2\debug\exitaction.obj
+c:\phase2_code\phase_2\debug\grid.obj
+c:\phase2_code\phase_2\debug\image.obj
+c:\phase2_code\phase_2\debug\input.obj
+c:\phase2_code\phase_2\debug\inputdicevalueaction.obj
+c:\phase2_code\phase_2\debug\jcomapi.obj
+c:\phase2_code\phase_2\debug\jcparam.obj
+c:\phase2_code\phase_2\debug\jdapimin.obj
+c:\phase2_code\phase_2\debug\jdapistd.obj
+c:\phase2_code\phase_2\debug\jdatasrc.obj
+c:\phase2_code\phase_2\debug\jdcoefct.obj
+c:\phase2_code\phase_2\debug\jdcolor.obj
+c:\phase2_code\phase_2\debug\jddctmgr.obj
+c:\phase2_code\phase_2\debug\jdhuff.obj
+c:\phase2_code\phase_2\debug\jdinput.obj
+c:\phase2_code\phase_2\debug\jdmainct.obj
+c:\phase2_code\phase_2\debug\jdmarker.obj
+c:\phase2_code\phase_2\debug\jdmaster.obj
+c:\phase2_code\phase_2\debug\jdmerge.obj
+c:\phase2_code\phase_2\debug\jdphuff.obj
+c:\phase2_code\phase_2\debug\jdpostct.obj
+c:\phase2_code\phase_2\debug\jdsample.obj
+c:\phase2_code\phase_2\debug\jdtrans.obj
+c:\phase2_code\phase_2\debug\jerror.obj
+c:\phase2_code\phase_2\debug\jidctflt.obj
+c:\phase2_code\phase_2\debug\jidctfst.obj
+c:\phase2_code\phase_2\debug\jidctint.obj
+c:\phase2_code\phase_2\debug\jidctred.obj
+c:\phase2_code\phase_2\debug\jmemmgr.obj
+c:\phase2_code\phase_2\debug\jmemnobs.obj
+c:\phase2_code\phase_2\debug\jpegload.obj
+c:\phase2_code\phase_2\debug\jquant1.obj
+c:\phase2_code\phase_2\debug\jquant2.obj
+c:\phase2_code\phase_2\debug\jutils.obj
+c:\phase2_code\phase_2\debug\keyqueue.obj
+c:\phase2_code\phase_2\debug\main.obj
+c:\phase2_code\phase_2\debug\mousequeue.obj
+c:\phase2_code\phase_2\debug\movecardaction.obj
+c:\phase2_code\phase_2\debug\newgameaction.obj
+c:\phase2_code\phase_2\debug\normalcard.obj
+c:\phase2_code\phase_2\debug\output.obj
+c:\phase2_code\phase_2\debug\pastecardaction.obj
+c:\phase2_code\phase_2\debug\player.obj
+c:\phase2_code\phase_2\debug\rolldiceaction.obj
+c:\phase2_code\phase_2\debug\savegridaction.obj
+c:\phase2_code\phase_2\debug\selectcardaction.obj
+c:\phase2_code\phase_2\debug\shufflecardaction.obj
+c:\phase2_code\phase_2\debug\switchtodesignmodeaction.obj
+c:\phase2_code\phase_2\debug\switchtoplaymodeaction.obj
+c:\phase2_code\phase_2\debug\windowinput.obj
+c:\phase2_code\phase_2\debug\pt project.pdb
+c:\phase2_code\phase_2\debug\pt project.bsc
+c:\phase2_code\phase_2\debug\pt project.tlog\bscmake.command.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\bscmake.read.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\bscmake.write.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\cl.command.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\cl.items.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\cl.read.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\cl.write.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link-cvtres.read.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link-cvtres.write.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link-rc.read.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link-rc.write.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link.command.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link.read.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link.read.2.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link.secondary.1.tlog
+c:\phase2_code\phase_2\debug\pt project.tlog\link.write.1.tlog

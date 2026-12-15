@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\Deletecardaction.obj",
+            "primary-output": ".\\Debug\\Deletecardaction.cpp.obj.dt.obj",
             "outputs": [
                 ".\\Debug\\Deletecardaction.cpp.obj.dt.module.json",
                 ".\\Debug\\Deletecardaction.cpp.obj.dt.d.json"
