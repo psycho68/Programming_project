@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+﻿﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -135,6 +135,8 @@
     <ClCompile Include="Card.cpp" />
     <ClCompile Include="Card_KNG.cpp" />
     <ClCompile Include="Card_LDR.cpp" />
+    <ClCompile Include="Card_NYT.cpp" />
+    <ClCompile Include="Card_Qun.cpp" />
     <ClCompile Include="Card_ROK.cpp" />
     <ClCompile Include="Cell.cpp" />
     <ClCompile Include="CellPosition.cpp" />
@@ -199,6 +201,8 @@
     <ClInclude Include="Card.h" />
     <ClInclude Include="Card_KNG.h" />
     <ClInclude Include="Card_LDR.h" />
+    <ClInclude Include="Card_NYT.h" />
+    <ClInclude Include="Card_Qun.h" />
     <ClInclude Include="Card_ROK.h" />
     <ClInclude Include="Cell.h" />
     <ClInclude Include="CellPosition.h" />
