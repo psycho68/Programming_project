@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\NormalCard.h.obj.dt.obj",
+            "primary-output": ".\\Debug\\NormalCard.obj",
             "outputs": [
                 ".\\Debug\\NormalCard.h.obj.dt.module.json",
                 ".\\Debug\\NormalCard.h.obj.dt.d.json"
