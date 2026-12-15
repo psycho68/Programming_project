@@ -8,6 +8,13 @@
 #include "SwitchToPlayModeAction.h"
 #include "SwitchToDesignModeAction.h"
 #include "ExitAction.h"
+#include "Selectcardaction.h"
+#include "Copycardaction.h"
+#include "Pastecardaction.h"
+#include "Deletecardaction.h"
+#include "movecardaction.h"
+#include "shufflecardaction.h"
+#include "savegridaction.h"
 
 ///TODO: Add #include for all action types
 
@@ -80,6 +87,33 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 
 	case TO_DESIGN_MODE:
 		pAct = new SwitchToDesignModeAction(this);
+		break;
+	case SELECT_CARD:
+		pAct = new Selectcardaction(this);
+		break;
+
+	case COPY_CARD:
+		pAct = new Copycardaction(this);
+		break;
+
+	case PASTE_CARD:
+		pAct = new Pastecardaction(this);
+		break;
+
+	case DELETE_CARD:
+		pAct = new Deletecardaction(this);
+		break;
+
+	case MOVE_CARD:
+		pAct = new movecardaction(this);
+		break;
+
+	case SHUFFLE_CARD:
+		pAct = new shufflecardaction(this);
+		break;
+
+	case SAVE_GRID:
+		pAct = new savegridaction(this);
 		break;
 
 	case INPUT_DICE_VALUE:

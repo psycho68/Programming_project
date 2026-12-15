@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\savegridaction.cpp.obj.dt.obj",
+            "outputs": [
+                ".\\Debug\\savegridaction.cpp.obj.dt.module.json",
+                ".\\Debug\\savegridaction.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

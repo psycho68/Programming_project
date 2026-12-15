@@ -3,6 +3,7 @@
 
 class NormalCard :	public Card
 {
+protected:
 	void MovePlayer(Grid* pGrid, Player* pPlayer, const CellPosition& newPos, bool applyCard);
 
 public:
