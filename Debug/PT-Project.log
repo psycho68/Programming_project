@@ -1,3 +1,63 @@
 ﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
-  Input.cpp
-  PT-Project.vcxproj -> C:\ACTUAL_project\Debug\PT Project.exe
+  Selectcardaction.cpp
+  Pastecardaction.cpp
+C:\ACTUAL_project\Selectcardaction.cpp(23,14): error C2039: 'Selectedcardpos': is not a member of 'Grid'
+      C:\ACTUAL_project\Grid.h(16,7):
+      see declaration of 'Grid'
+  
+C:\ACTUAL_project\Selectcardaction.cpp(40,23): error C2039: 'Selectcardpos': is not a member of 'Grid'
+      C:\ACTUAL_project\Grid.h(16,7):
+      see declaration of 'Grid'
+  
+C:\ACTUAL_project\Pastecardaction.cpp(23,42): error C2039: 'Copy': is not a member of 'Card'
+      C:\ACTUAL_project\Card.h(11,7):
+      see declaration of 'Card'
+  
+C:\ACTUAL_project\Pastecardaction.cpp(24,12): error C2039: 'Setposition': is not a member of 'Card'
+      C:\ACTUAL_project\Card.h(11,7):
+      see declaration of 'Card'
+  
+  Grid.cpp
+  Deletecardaction.cpp
+C:\ACTUAL_project\Deletecardaction.h(17,1): error C2059: syntax error: '}'
+  (compiling source file 'Deletecardaction.cpp')
+  
+C:\ACTUAL_project\Deletecardaction.h(17,1): error C2143: syntax error: missing ';' before '}'
+  (compiling source file 'Deletecardaction.cpp')
+  
+C:\ACTUAL_project\Deletecardaction.cpp(11,37): error C2039: 'Getselectedcard': is not a member of 'Grid'
+      C:\ACTUAL_project\Grid.h(16,7):
+      see declaration of 'Grid'
+  
+C:\ACTUAL_project\Deletecardaction.cpp(25,9): error C2039: 'Selectcardpos': is not a member of 'Grid'
+      C:\ACTUAL_project\Grid.h(16,7):
+      see declaration of 'Grid'
+  
+  Copycardaction.cpp
+C:\ACTUAL_project\Copycardaction.cpp(12,27): error C2039: 'Getselectedcard': is not a member of 'Grid'
+      C:\ACTUAL_project\Grid.h(16,7):
+      see declaration of 'Grid'
+  
+C:\ACTUAL_project\Copycardaction.cpp(18,33): error C2039: 'Copy': is not a member of 'Card'
+      C:\ACTUAL_project\Card.h(11,7):
+      see declaration of 'Card'
+  
+  Card_ROK.cpp
+  AddCardAction.cpp
+  Generating Code...
+  Skipping... (no relevant changes detected)
+  SwitchToPlayModeAction.cpp
+  SwitchToDesignModeAction.cpp
+  RollDiceAction.cpp
+  Player.cpp
+  NormalCard.cpp
+  NewGameAction.cpp
+  InputDiceValueAction.cpp
+  ExitAction.cpp
+  ChessCard.cpp
+  Cell.cpp
+  Card_Qun.cpp
+  Card_LDR.cpp
+  Card_KNG.cpp
+  Card.cpp
+  ApplicationManager.cpp

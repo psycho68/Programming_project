@@ -111,6 +111,18 @@ void Grid::ApplyToPlayersInRange(ChessCard* pCard)
 			pCard->ApplyOnPlayer(this, playerList[i]);  // the card decides what happens to him
 	}
 }
+int Grid::CountPlayersInRange(ChessCard* pCard)
+{
+	int count = 0;
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
+		CellPosition playerPos = playerList[i]->GetCell()->GetCellPosition();
+
+		if (!playerList[i]->IsDead() && pCard->inrange(playerPos)) // alive and in the card's range
+			count++;
+	}
+	return count;
+}
 // ========= Setters and Getters Functions =========
 
 
