@@ -223,7 +223,12 @@
     <ClCompile Include="savegridaction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="movecardaction.cpp" />
+    <ClCompile Include="shufflecardaction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="movecardaction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -374,7 +379,12 @@
     <ClInclude Include="savegridaction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="movecardaction.h" />
+    <ClInclude Include="movecardaction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="shufflecardaction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
