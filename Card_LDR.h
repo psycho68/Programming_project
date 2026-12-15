@@ -14,11 +14,17 @@ class Card_LDR : public NormalCard
 public:
 	Card_LDR(const CellPosition & pos); // A Constructor takes card position
 
-	void SetRows(int rows); // A setter for the number of rows for any validations
+	void SetRows(int rows);
+	virtual bool CanBeAdded(Grid* pGrid);
+	// A setter for the number of rows for any validations
 
 	virtual void ReadCardInputs(Grid * pGrid); // Reads the card inputs of Card_LDR which is: "rows", which should be read in "design-mode"
 
-	virtual void Apply(Grid* pGrid, Player* pPlayer); // Applies the effect of Card_LDR on the passed Player in "play-mode"
+	virtual void Apply(Grid* pGrid, Player* pPlayer);
+	virtual Card* Copy()const;
+	virtual void Save(ofstream& OutFile);
+	virtual void Load(ifstream& InFile);
+	// Applies the effect of Card_LDR on the passed Player in "play-mode"
 	                                                  // by moving him up the number of "rows"
 	
 	virtual ~Card_LDR(); // A Virtual Destructor
