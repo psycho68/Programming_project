@@ -135,7 +135,12 @@
     <ClCompile Include="Card.cpp" />
     <ClCompile Include="Card_KNG.cpp" />
     <ClCompile Include="Card_LDR.cpp" />
+<<<<<<< HEAD
     <ClCompile Include="Card_QUN.cpp" />
+=======
+    <ClCompile Include="Card_NYT.cpp" />
+    <ClCompile Include="Card_Qun.cpp" />
+>>>>>>> de705d292a3dc19f4da50c1c663c96d486f781d4
     <ClCompile Include="Card_ROK.cpp" />
     <ClCompile Include="Cell.cpp" />
     <ClCompile Include="CellPosition.cpp" />
@@ -200,7 +205,12 @@
     <ClInclude Include="Card.h" />
     <ClInclude Include="Card_KNG.h" />
     <ClInclude Include="Card_LDR.h" />
+<<<<<<< HEAD
     <ClInclude Include="Card_QUN.h" />
+=======
+    <ClInclude Include="Card_NYT.h" />
+    <ClInclude Include="Card_Qun.h" />
+>>>>>>> de705d292a3dc19f4da50c1c663c96d486f781d4
     <ClInclude Include="Card_ROK.h" />
     <ClInclude Include="Cell.h" />
     <ClInclude Include="CellPosition.h" />
