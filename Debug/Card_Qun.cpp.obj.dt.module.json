@@ -3,10 +3,10 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\Card_Qun.obj",
+            "primary-output": ".\\Debug\\Card_QUN.obj",
             "outputs": [
-                ".\\Debug\\Card_Qun.cpp.obj.dt.module.json",
-                ".\\Debug\\Card_Qun.cpp.obj.dt.d.json"
+                ".\\Debug\\Card_QUN.cpp.obj.dt.module.json",
+                ".\\Debug\\Card_QUN.cpp.obj.dt.d.json"
             ],
             "requires": []
         }
