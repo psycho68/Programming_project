@@ -14,6 +14,7 @@
 #include "movecardaction.h"
 #include "shufflecardaction.h"
 #include "savegridaction.h"
+#include "opengridaction.h"
 
 ///TODO: Add #include for all action types
 
@@ -113,6 +114,9 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 
 	case SAVE_GRID:
 		pAct = new savegridaction(this);
+		break;
+	case OPEN_GRID:
+		pAct = new opengridaction(this);
 		break;
 
 	case INPUT_DICE_VALUE:
