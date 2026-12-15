@@ -49,6 +49,10 @@ void Cell::SetHighlighted(bool h)
 {
 	highlighted = h;
 }
+void Cell::RemoveCard()
+{
+	pCard = NULL;
+}
 bool Cell::selected() const
 {
 	return highlighted;
