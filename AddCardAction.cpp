@@ -52,7 +52,7 @@ void AddCardAction::Execute()
 	else if (cardCode == "KNG")
 		pCard = new Card_KNG(cardPosition);
 	else if (cardCode == "QUN")
-		pCard = new Card_Qun(cardPosition);
+		pCard = new Card_QUN(cardPosition);
 	else if (cardCode == "ROK")
 		pCard = new Card_ROK(cardPosition);
 	else if (cardCode == "NYT")
