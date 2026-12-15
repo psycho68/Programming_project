@@ -135,6 +135,7 @@
     <ClCompile Include="Card.cpp" />
     <ClCompile Include="Card_KNG.cpp" />
     <ClCompile Include="Card_LDR.cpp" />
+    <ClCompile Include="Card_NYT.cpp" />
     <ClCompile Include="Card_Qun.cpp" />
     <ClCompile Include="Card_ROK.cpp" />
     <ClCompile Include="Cell.cpp" />
@@ -200,6 +201,7 @@
     <ClInclude Include="Card.h" />
     <ClInclude Include="Card_KNG.h" />
     <ClInclude Include="Card_LDR.h" />
+    <ClInclude Include="Card_NYT.h" />
     <ClInclude Include="Card_Qun.h" />
     <ClInclude Include="Card_ROK.h" />
     <ClInclude Include="Cell.h" />
