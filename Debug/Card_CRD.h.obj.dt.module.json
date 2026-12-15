@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Card_CRD.obj",
+            "outputs": [
+                ".\\Debug\\Card_CRD.h.obj.dt.module.json",
+                ".\\Debug\\Card_CRD.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

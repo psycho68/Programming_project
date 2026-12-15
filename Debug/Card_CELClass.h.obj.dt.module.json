@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Card_CELClass.obj",
+            "outputs": [
+                ".\\Debug\\Card_CELClass.h.obj.dt.module.json",
+                ".\\Debug\\Card_CELClass.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
