@@ -1,11 +1,11 @@
 #include "Card_Qun.h"
-Card_Qun::Card_Qun(const CellPosition& pos) :ChessCard(pos)
+Card_QUN::Card_QUN(const CellPosition& pos) :ChessCard(pos)
 {
 	cardCode = "QUN";
 }
 
 
-bool Card_Qun::inrange(const CellPosition& cellPos) const
+bool Card_QUN::inrange(const CellPosition& cellPos) const
 {
 	int rowDiff = cellPos.VCell() - position.VCell();
 	int colDiff = cellPos.HCell() - position.HCell();
@@ -25,7 +25,7 @@ bool Card_Qun::inrange(const CellPosition& cellPos) const
 	return false;
 }
 
-void Card_Qun::ApplyOnPlayer(Grid* pGrid, Player* pPlayer)
+void Card_QUN::ApplyOnPlayer(Grid* pGrid, Player* pPlayer)
 {
 	if (pPlayer->IsDead())   
 		return;//already mayet
@@ -36,7 +36,7 @@ void Card_Qun::ApplyOnPlayer(Grid* pGrid, Player* pPlayer)
 		pPlayer->Kill(pGrid);//keda yebaa mat
 }
 
-void Card_Qun::Apply(Grid* pGrid, Player* pPlayer)
+void Card_QUN::Apply(Grid* pGrid, Player* pPlayer)
 {
 
 	pGrid->PrintErrorMessage("You have reached a card: <QUN>. Click to continue ...");
@@ -53,10 +53,10 @@ void Card_Qun::Apply(Grid* pGrid, Player* pPlayer)
 
 	pGrid->SetRangeHighlight(this, false);
 }
-Card* Card_Qun::Copy() const
+Card* Card_QUN::Copy() const
 {
-	return new Card_Qun(position);
+	return new Card_QUN(position);
 }
-Card_Qun::~Card_Qun()
+Card_QUN::~Card_QUN()
 {
 }

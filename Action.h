@@ -6,6 +6,8 @@
 // Base class for all possible actions/operations (actions are icons of the "toolbar")
 class Action
 {
+	string cardCode;           // 1- the card code
+	CellPosition cardPosition; // 2- cell position of the card
 protected:
 
 	ApplicationManager *pManager;	// Actions needs ApplicationManager to do their job
