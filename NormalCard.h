@@ -3,6 +3,7 @@
 
 class NormalCard :	public Card
 {
+	void MovePlayer(Grid* pGrid, Player* pPlayer, const CellPosition& newPos, bool applyCard);
 
 public:
 
@@ -10,8 +11,9 @@ public:
 
 	///TODO: decide the virtual function to override here (if any)
 
-	virtual	color GetCellColor(); // Returns the cell background color of the card type
-
+	virtual	color GetCellColor(); 
+	// Returns the cell background color of the card type
+	virtual bool CanBeAdded(Grid* pGrid);
 	virtual ~NormalCard();
 };
 
