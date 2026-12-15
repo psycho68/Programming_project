@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\movecardaction.cpp.obj.dt.obj",
+            "outputs": [
+                ".\\Debug\\movecardaction.cpp.obj.dt.module.json",
+                ".\\Debug\\movecardaction.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
