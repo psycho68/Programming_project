@@ -335,7 +335,8 @@
             "c:\\phase2_code\\phase_2\\deletecardaction.h",
             "c:\\phase2_code\\phase_2\\movecardaction.h",
             "c:\\phase2_code\\phase_2\\shufflecardaction.h",
-            "c:\\phase2_code\\phase_2\\savegridaction.h"
+            "c:\\phase2_code\\phase_2\\savegridaction.h",
+            "c:\\phase2_code\\phase_2\\opengridaction.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
