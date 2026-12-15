@@ -37,6 +37,11 @@ void Card::ReadCardInputs(Grid * pGrid)
 }
 
 
+bool Card::CanBeAdded(Grid* pGrid)
+{
+	return true;
+}
+
 Card::~Card()
 {
 }

@@ -3,7 +3,7 @@
 #include "Input.h"
 #include "Output.h"
 #include "Card_LDR.h"
-
+#include "Card_KNG.h"
 AddCardAction::AddCardAction(ApplicationManager *pApp) : Action(pApp)
 {
 	// Initializes the pManager pointer of Action with the passed pointer
@@ -54,7 +54,8 @@ void AddCardAction::Execute()
 		pCard = new Card_LDR(cardPosition);
 
 	///TODO: Add the remaining else-if-condition cases of other card types
-
+	else if (cardCode == "KNG")
+		pCard = new Card_KNG(cardPosition);
 
 
 	// 3- If pCard is correctly set in the if-condition case (i.e. if pCard is pointing to an object -- NOT NULL)
@@ -62,7 +63,13 @@ void AddCardAction::Execute()
 	{
 		// A- We get a pointer to the Game from the ApplicationManager
 		Grid* pGrid = pManager->GetGrid();
-
+		
+		if (!pCard->CanBeAdded(pGrid))
+		{
+			pGrid->PrintErrorMessage("Error: this card cannot be added here! Click to continue ...");
+			delete pCard; 
+			return;
+		}
 		// B- Make the "pCard" reads its own card inputs: ReadCardInputs(), 
 		//    It is virtual and depends on the card type
 		pCard->ReadCardInputs(pGrid); // This function also sets the data members of the card

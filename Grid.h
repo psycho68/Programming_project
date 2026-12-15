@@ -45,10 +45,7 @@ public:
 	void UpdatePlayerCell(Player* player, const CellPosition& newPosition);
 	void SetRangeHighlight(ChessCard* pCard, bool highlight); // highlights (or un-highlights) all cells in the chess card's range
 	void ApplyToPlayersInRange(ChessCard* pCard);             // calls the card's effect on every player standing in its range
-	void UpdatePlayerCell(Player * player, const CellPosition & newPosition); // Update the player's pCell with the cellList's Cell pointer of the "newPosition",
-	                                                                          // Clears the player's circle from the previous cell
-	    																	  // and  Draws it in the new cell
-
+	
 	// ========= Setters and Getters Functions =========
 
 	Input * GetInput() const;	// Gets a Pointer to the Input
@@ -80,7 +77,7 @@ public:
 
 	void PrintErrorMessage(string msg); // Prints an error message on statusbar, Waits for mouse click then clears statusbar
 									    // We added this function once here because it is used many times by other classes
-
+	int CountCards(string code) const; // returns how many cards on the grid have this card code
 	~Grid(); // A destructor for any needed deallcations
 };
 

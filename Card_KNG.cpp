@@ -42,6 +42,12 @@ void Card_KNG::Apply(Grid* pGrid, Player* pPlayer)
 	
 	pGrid->SetRangeHighlight(this, false);
 }
+bool Card_KNG::CanBeAdded(Grid* pGrid)
+{
+	if (pGrid->CountCards("KNG") >= 2)
+		return false;
+	return true;
+}
 Card_KNG::~Card_KNG()
 {
 }

@@ -48,7 +48,7 @@ public:
 	//virtual void Load(ifstream &Infile) = 0;	// Loads and Reads the GameObject parameters from the file
 
 	virtual	color GetCellColor() = 0; // Returns the cell background color of the card type
-
+	virtual bool CanBeAdded(Grid* pGrid); // checks this card type's constraints before adding it (true = allowed)
 	virtual ~Card(); // A Virtual Destructor
 };
 

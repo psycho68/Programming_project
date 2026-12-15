@@ -231,6 +231,21 @@ void Grid::PrintErrorMessage(string msg)
 }
 
 
+int Grid::CountCards(string code) const
+{
+	int count = 0;
+	for (int i = 0; i < NumVerticalCells; i++)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++)
+		{
+			Card* pCard = cellList[i][j]->GetCard();
+			if (pCard != NULL && pCard->GetCardCode() == code)
+				count++;
+		}
+	}
+	return count;
+}
+
 Grid::~Grid()
 {
 	delete pInput;

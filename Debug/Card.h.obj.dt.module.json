@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Card.obj",
+            "outputs": [
+                ".\\Debug\\Card.h.obj.dt.module.json",
+                ".\\Debug\\Card.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
