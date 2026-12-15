@@ -52,6 +52,7 @@ public:
 	void SetRangeHighlight(ChessCard* pCard, bool highlight); // highlights (or un-highlights) all cells in the chess card's range
 	void ApplyToPlayersInRange(ChessCard* pCard);             // calls the card's effect on every player standing in its range
 	int CountPlayersInRange(ChessCard* pCard); // how many alive players stand in the card's range
+	void cleargrid();
 	// ========= Setters and Getters Functions =========
 
 	Input * GetInput() const;	// Gets a Pointer to the Input

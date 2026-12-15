@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\Cell.obj",
+            "primary-output": ".\\Debug\\Cell.h.obj.dt.obj",
             "outputs": [
                 ".\\Debug\\Cell.h.obj.dt.module.json",
                 ".\\Debug\\Cell.h.obj.dt.d.json"

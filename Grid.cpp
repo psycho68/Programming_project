@@ -176,6 +176,24 @@ void Grid::SaveAll(ofstream& OutFile) const
 		}
 	}
 }
+void Grid::cleargrid() //ka2eno bysearch bs beyemsah elmarady
+{
+	for (int i = 0; i < NumVerticalCells; i++)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++)
+		{
+			Card* pCard = cellList[i][j]->GetCard();
+			if (pCard != NULL)
+			{
+				RemoveCardFromCell(cellList[i][j]->GetCellPosition());
+				delete pCard;
+			}
+		}
+	}
+	SetClipboard(NULL);  // fady elclipboard
+	Selectcardpos(CellPosition()); // un-highlights elcelss kolaha
+}
+
 // ========= Setters and Getters Functions =========
 
 
