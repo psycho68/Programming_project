@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\Card_QUN.obj",
+            "primary-output": ".\\Debug\\Card_QUN.h.obj.dt.obj",
             "outputs": [
                 ".\\Debug\\Card_QUN.h.obj.dt.module.json",
                 ".\\Debug\\Card_QUN.h.obj.dt.d.json"
