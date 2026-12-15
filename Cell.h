@@ -33,6 +33,7 @@ public:
 
 	Card * GetCard() const;     // A getter for pCard of the cell
 	void SetHighlighted(bool h);
+	void RemoveCard(); 
 	bool selected() const;
 
 	// ======= Drawing Functions ======= 

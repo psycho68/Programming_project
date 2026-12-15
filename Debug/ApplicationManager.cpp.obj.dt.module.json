@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\ApplicationManager.obj",
+            "primary-output": ".\\Debug\\ApplicationManager.cpp.obj.dt.obj",
             "outputs": [
                 ".\\Debug\\ApplicationManager.cpp.obj.dt.module.json",
                 ".\\Debug\\ApplicationManager.cpp.obj.dt.d.json"

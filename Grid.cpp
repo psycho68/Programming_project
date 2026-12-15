@@ -62,7 +62,7 @@ void Grid::RemoveCardFromCell(const CellPosition & pos)
 	{
 		// Note: you can deallocate the object here before setting the pointer to null if it is needed
 
-		cellList[pos.VCell()][pos.HCell()]->SetCard(NULL);
+		cellList[pos.VCell()][pos.HCell()]->RemoveCard();
 	}
 }
 

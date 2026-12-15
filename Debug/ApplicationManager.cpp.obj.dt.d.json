@@ -328,7 +328,14 @@
             "c:\\phase2_code\\phase_2\\newgameaction.h",
             "c:\\phase2_code\\phase_2\\switchtoplaymodeaction.h",
             "c:\\phase2_code\\phase_2\\switchtodesignmodeaction.h",
-            "c:\\phase2_code\\phase_2\\exitaction.h"
+            "c:\\phase2_code\\phase_2\\exitaction.h",
+            "c:\\phase2_code\\phase_2\\selectcardaction.h",
+            "c:\\phase2_code\\phase_2\\copycardaction.h",
+            "c:\\phase2_code\\phase_2\\pastecardaction.h",
+            "c:\\phase2_code\\phase_2\\deletecardaction.h",
+            "c:\\phase2_code\\phase_2\\movecardaction.h",
+            "c:\\phase2_code\\phase_2\\shufflecardaction.h",
+            "c:\\phase2_code\\phase_2\\savegridaction.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
