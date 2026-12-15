@@ -53,11 +53,11 @@ void AddCardAction::Execute()
 	// 2- If condition on the "cardCode" and create the appropriate card object type
 
 	Card * pCard = NULL; // will point to the card object type
-	if (cardCode == "LDR")
-		pCard = new Card_LDR(cardPosition);
+	//if (cardCode == "LDR")
+	//	pCard = new Card_LDR(cardPosition);
 
 	///TODO: Add the remaining else-if-condition cases of other card types
-	 else if (cardCode == "KNG")
+	  if (cardCode == "KNG")
 		pCard = new Card_KNG(cardPosition);
 	else if (cardCode == "QUN")
 		pCard = new Card_Qun(cardPosition);

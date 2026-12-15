@@ -172,9 +172,6 @@
     <ClCompile Include="Output.cpp">
       <Filter>GUIClasses</Filter>
     </ClCompile>
-    <ClCompile Include="NormalCard.cpp">
-      <Filter>GameObjects\Cards</Filter>
-    </ClCompile>
     <ClCompile Include="Card_LDR.cpp">
       <Filter>GameObjects\Cards</Filter>
     </ClCompile>
@@ -209,7 +206,12 @@
     <ClCompile Include="Card_ROK.cpp">
       <Filter>GameObjects\Cards</Filter>
     </ClCompile>
-    <ClCompile Include="Card_NYT.cpp" />
+    <ClCompile Include="NormalCard.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_NYT.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -346,7 +348,9 @@
     <ClInclude Include="Card_ROK.h">
       <Filter>GameObjects\Cards</Filter>
     </ClInclude>
-    <ClInclude Include="Card_NYT.h" />
+    <ClInclude Include="Card_NYT.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
