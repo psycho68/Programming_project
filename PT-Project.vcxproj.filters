@@ -202,6 +202,13 @@
     <ClCompile Include="Card_Qun.cpp">
       <Filter>GameObjects\Cards</Filter>
     </ClCompile>
+    <ClCompile Include="Copycardaction.cpp" />
+    <ClCompile Include="Deletecardaction.cpp" />
+    <ClCompile Include="Pastecardaction.cpp" />
+    <ClCompile Include="Selectcardaction.cpp" />
+    <ClCompile Include="Card_ROK.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -329,6 +336,13 @@
       <Filter>GameObjects\Cards</Filter>
     </ClInclude>
     <ClInclude Include="Card_Qun.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="Copycardaction.h" />
+    <ClInclude Include="Deletecardaction.h" />
+    <ClInclude Include="Pastecardaction.h" />
+    <ClInclude Include="Selectcardaction.h" />
+    <ClInclude Include="Card_ROK.h">
       <Filter>GameObjects\Cards</Filter>
     </ClInclude>
   </ItemGroup>

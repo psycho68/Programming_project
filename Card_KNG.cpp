@@ -48,6 +48,10 @@ bool Card_KNG::CanBeAdded(Grid* pGrid)
 		return false;
 	return true;
 }
+Card* Card_KNG::Copy() const
+{
+	return new Card_KNG(position);
+}
 Card_KNG::~Card_KNG()
 {
 }

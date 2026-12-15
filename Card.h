@@ -3,6 +3,7 @@
 #include "Player.h"
 #include "CellPosition.h"
 #include <string>
+#include <fstream>
 using namespace std;
 
 // Base Class of All Types of Cards

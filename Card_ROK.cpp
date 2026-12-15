@@ -64,7 +64,10 @@ void Card_ROK::Apply(Grid* pGrid, Player* pPlayer)
 	pGrid->SetRangeHighlight(this, false);
 	pOutput->ClearStatusBar();
 }
-
+Card* Card_ROK::Copy() const
+{
+	return new Card_ROK(position);
+}
 Card_ROK::~Card_ROK()
 {
 }

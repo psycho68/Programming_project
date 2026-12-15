@@ -53,6 +53,10 @@ void Card_Qun::Apply(Grid* pGrid, Player* pPlayer)
 
 	pGrid->SetRangeHighlight(this, false);
 }
+Card* Card_Qun::Copy() const
+{
+	return new Card_Qun(position);
+}
 Card_Qun::~Card_Qun()
 {
 }
