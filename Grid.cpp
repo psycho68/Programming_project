@@ -3,7 +3,7 @@
 #include "Cell.h"
 #include "Card.h"
 #include "Player.h"
-
+#include "ChessCard.h"
 Grid::Grid(Input * pInput, Output * pOutput) : pInput(pInput), pOutput(pOutput) // Initializing pInput, pOutput
 {
 	// Allocate the Cell Card of the cellList
@@ -79,7 +79,38 @@ void Grid::UpdatePlayerCell(Player * player, const CellPosition & newPosition)
 	player->Draw(pOutput);
 }
 
+void Grid::SetRangeHighlight(ChessCard* pCard, bool highlight)
+{
+	// 1- go through all cells, and change only the ones in the card's range
+	for (int i = 0; i < NumVerticalCells; i++)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++)
+		{
+			if (pCard->inrange(cellList[i][j]->GetCellPosition()))
+			{
+				cellList[i][j]->SetHighlighted(highlight);
+				cellList[i][j]->Draw(pOutput);   // redraw it so the border change shows
+			}
+		}
+	}
 
+	// 2- redrawing a cell paints over the players on it, so draw all players again
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
+		playerList[i]->Draw(pOutput);
+	}
+}
+
+void Grid::ApplyToPlayersInRange(ChessCard* pCard)
+{
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
+		CellPosition playerPos = playerList[i]->GetCell()->GetCellPosition();
+
+		if (pCard->inrange(playerPos))                  // the card decides if the player is in range
+			pCard->ApplyOnPlayer(this, playerList[i]);  // the card decides what happens to him
+	}
+}
 // ========= Setters and Getters Functions =========
 
 

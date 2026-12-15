@@ -11,6 +11,7 @@
 class Cell;
 class Card;
 class Player;
+class ChessCard;
 
 class Grid
 {
@@ -41,7 +42,9 @@ public:
 	                                             // otherwise return false and don't add
 
 	void RemoveCardFromCell(const CellPosition & pos); // Removes the Card of the Cell of the passed "position"
-
+	void UpdatePlayerCell(Player* player, const CellPosition& newPosition);
+	void SetRangeHighlight(ChessCard* pCard, bool highlight); // highlights (or un-highlights) all cells in the chess card's range
+	void ApplyToPlayersInRange(ChessCard* pCard);             // calls the card's effect on every player standing in its range
 	void UpdatePlayerCell(Player * player, const CellPosition & newPosition); // Update the player's pCell with the cellList's Cell pointer of the "newPosition",
 	                                                                          // Clears the player's circle from the previous cell
 	    																	  // and  Draws it in the new cell

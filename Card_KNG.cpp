@@ -17,8 +17,30 @@ bool Card_KNG::inrange(const CellPosition& cellPos) const
 
 	return false;   
 }
-void Card_KNG::Apply(Grid* pGrid, Player* pPlayer) {
+void Card_KNG::ApplyOnPlayer(Grid* pGrid, Player* pPlayer)
+{
+	if (pPlayer->IsDead())   
+		return;
 
+	pPlayer->Kill(pGrid);    
+}
+
+void Card_KNG::Apply(Grid* pGrid, Player* pPlayer)
+{
+	
+	pGrid->PrintErrorMessage("You have reached a card: <KNG>. Click to continue ...");
+
+	
+	pGrid->SetRangeHighlight(this, true);
+
+	
+	pGrid->PrintErrorMessage("King: all players in the highlighted cells will be killed. Click to continue ...");
+
+	
+	pGrid->ApplyToPlayersInRange(this);
+
+	
+	pGrid->SetRangeHighlight(this, false);
 }
 Card_KNG::~Card_KNG()
 {

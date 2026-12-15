@@ -9,7 +9,10 @@ ChessCard::ChessCard(const CellPosition & pos) : Card(pos)
 ChessCard::~ChessCard()
 {
 }
-
+void ChessCard::ApplyOnPlayer(Grid* pGrid, Player* pPlayer)
+{
+	
+}
 color ChessCard::GetCellColor()
 {
 	return UI.CellColor_HasChessCard;
