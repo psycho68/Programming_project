@@ -41,6 +41,18 @@ bool Card::CanBeAdded(Grid* pGrid)
 {
 	return true;
 }
+void Card::Setposition(const CellPosition& pos)
+{
+	position = pos;
+}
+void Card::Save(ofstream& OutFile)
+{
+}
+
+void Card::Load(ifstream& InFile)
+{
+}
+
 
 Card::~Card()
 {

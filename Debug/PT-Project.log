@@ -1,63 +1,203 @@
 ﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
-  Selectcardaction.cpp
-  Pastecardaction.cpp
-C:\ACTUAL_project\Selectcardaction.cpp(23,14): error C2039: 'Selectedcardpos': is not a member of 'Grid'
-      C:\ACTUAL_project\Grid.h(16,7):
-      see declaration of 'Grid'
-  
-C:\ACTUAL_project\Selectcardaction.cpp(40,23): error C2039: 'Selectcardpos': is not a member of 'Grid'
-      C:\ACTUAL_project\Grid.h(16,7):
-      see declaration of 'Grid'
-  
-C:\ACTUAL_project\Pastecardaction.cpp(23,42): error C2039: 'Copy': is not a member of 'Card'
-      C:\ACTUAL_project\Card.h(11,7):
-      see declaration of 'Card'
-  
-C:\ACTUAL_project\Pastecardaction.cpp(24,12): error C2039: 'Setposition': is not a member of 'Card'
-      C:\ACTUAL_project\Card.h(11,7):
-      see declaration of 'Card'
-  
-  Grid.cpp
-  Deletecardaction.cpp
-C:\ACTUAL_project\Deletecardaction.h(17,1): error C2059: syntax error: '}'
-  (compiling source file 'Deletecardaction.cpp')
-  
-C:\ACTUAL_project\Deletecardaction.h(17,1): error C2143: syntax error: missing ';' before '}'
-  (compiling source file 'Deletecardaction.cpp')
-  
-C:\ACTUAL_project\Deletecardaction.cpp(11,37): error C2039: 'Getselectedcard': is not a member of 'Grid'
-      C:\ACTUAL_project\Grid.h(16,7):
-      see declaration of 'Grid'
-  
-C:\ACTUAL_project\Deletecardaction.cpp(25,9): error C2039: 'Selectcardpos': is not a member of 'Grid'
-      C:\ACTUAL_project\Grid.h(16,7):
-      see declaration of 'Grid'
-  
-  Copycardaction.cpp
-C:\ACTUAL_project\Copycardaction.cpp(12,27): error C2039: 'Getselectedcard': is not a member of 'Grid'
-      C:\ACTUAL_project\Grid.h(16,7):
-      see declaration of 'Grid'
-  
-C:\ACTUAL_project\Copycardaction.cpp(18,33): error C2039: 'Copy': is not a member of 'Card'
-      C:\ACTUAL_project\Card.h(11,7):
-      see declaration of 'Card'
-  
-  Card_ROK.cpp
-  AddCardAction.cpp
-  Generating Code...
-  Skipping... (no relevant changes detected)
   SwitchToPlayModeAction.cpp
   SwitchToDesignModeAction.cpp
+  Selectcardaction.cpp
   RollDiceAction.cpp
+  Main.cpp
   Player.cpp
+  Pastecardaction.cpp
+  Output.cpp
   NormalCard.cpp
+C:\Phase2_Code\Phase_2\Output.cpp(126,8): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Phase2_Code\Phase_2\Output.cpp(127,8): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
   NewGameAction.cpp
   InputDiceValueAction.cpp
+  Input.cpp
+  Grid.cpp
+C:\Phase2_Code\Phase_2\Grid.cpp(138,20): error C2039: 'sethighlighted': is not a member of 'Cell'
+      C:\Phase2_Code\Phase_2\Cell.h(12,7):
+      see declaration of 'Cell'
+  
   ExitAction.cpp
+  Deletecardaction.cpp
+C:\Phase2_Code\Phase_2\Deletecardaction.h(17,1): error C2059: syntax error: '}'
+  (compiling source file 'Deletecardaction.cpp')
+  
+C:\Phase2_Code\Phase_2\Deletecardaction.h(17,1): error C2143: syntax error: missing ';' before '}'
+  (compiling source file 'Deletecardaction.cpp')
+  
+  Copycardaction.cpp
+  windowinput.cpp
+  mousequeue.cpp
+  keyqueue.cpp
+  image.cpp
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\image.cpp(115,29): warning C4018: '<': signed/unsigned mismatch
+  Generating Code...
+  Compiling...
+  colors.cpp
+  CMUgraphics.cpp
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(257,9): warning C4101: 'iX': unreferenced local variable
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(257,13): warning C4101: 'iY': unreferenced local variable
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(751,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(1164,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(1171,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(1202,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(1210,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Phase2_Code\Phase_2\CMUgraphicsLib\CMUgraphics.cpp(1357,23): warning C4018: '>': signed/unsigned mismatch
+  auxil.cpp
   ChessCard.cpp
+  CellPosition.cpp
   Cell.cpp
+  Card_ROK.cpp
   Card_Qun.cpp
   Card_LDR.cpp
   Card_KNG.cpp
   Card.cpp
   ApplicationManager.cpp
+  AddCardAction.cpp
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,15): error C2259: 'Card_LDR': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_LDR.h(9,7):
+      see declaration of 'Card_LDR'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,15):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,15):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,15):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,15):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,23): error C2259: 'Card_LDR': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_LDR.h(9,7):
+      see declaration of 'Card_LDR'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,23):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,23):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,23):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(56,23):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,15): error C2259: 'Card_KNG': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_KNG.h(4,7):
+      see declaration of 'Card_KNG'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,15):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,15):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,15):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,15):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,23): error C2259: 'Card_KNG': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_KNG.h(4,7):
+      see declaration of 'Card_KNG'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,23):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,23):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,23):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(60,23):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,15): error C2259: 'Card_Qun': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_Qun.h(5,7):
+      see declaration of 'Card_Qun'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,15):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,15):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,15):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,15):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,23): error C2259: 'Card_Qun': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_Qun.h(5,7):
+      see declaration of 'Card_Qun'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,23):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,23):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,23):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(62,23):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,15): error C2259: 'Card_ROK': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_ROK.h(3,7):
+      see declaration of 'Card_ROK'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,15):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,15):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,15):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,15):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,23): error C2259: 'Card_ROK': cannot instantiate abstract class
+      C:\Phase2_Code\Phase_2\Card_ROK.h(3,7):
+      see declaration of 'Card_ROK'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,23):
+      due to following members:
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,23):
+      'void Card::Save(std::ofstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(46,15):
+      see declaration of 'Card::Save'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,23):
+      'void Card::Load(std::ifstream &)': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(47,15):
+      see declaration of 'Card::Load'
+      C:\Phase2_Code\Phase_2\AddCardAction.cpp(64,23):
+      'Card *Card::Copy(void) const': is abstract
+      C:\Phase2_Code\Phase_2\Card.h(48,16):
+      see declaration of 'Card::Copy'
+  
+  Action.cpp
+  Generating Code...

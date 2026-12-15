@@ -123,6 +123,59 @@ int Grid::CountPlayersInRange(ChessCard* pCard)
 	}
 	return count;
 }
+bool Grid::Selectedcardpos(const CellPosition& pos)
+{
+	if (!pos.IsValidCell())
+	{
+		return false;
+	}
+	return cellList[pos.VCell()][pos.HCell()]->GetCard() != NULL;
+}
+void Grid::Selectcardpos(const CellPosition& pos)
+{
+	for (int i = 0; i < NumVerticalCells; i++)
+		for (int j = 0; j < NumHorizontalCells; j++)
+			cellList[i][j]->sethighlighted(i == pos.VCell() && j == pos.HCell());
+}
+Card* Grid::Getselectedcard()
+{
+	for (int i = 0; i < NumVerticalCells; i++)
+		for (int j = 0; j < NumHorizontalCells; j++)
+			if (cellList[i][j]->selected())
+				return cellList[i][j]->GetCard();
+	return NULL;
+}
+int Grid::CountCards() const
+{
+	int count = 0;
+
+	for (int i = 0; i < NumVerticalCells; i++)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++)
+		{
+			if (cellList[i][j]->GetCard() != NULL)
+			{
+				count++;
+			}
+		}
+	}
+	return count;
+}
+void Grid::SaveAll(ofstream& OutFile) const
+{
+	for (int i = 0; i < NumVerticalCells; i++)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++)
+		{
+			Card* pCard = cellList[i][j]->GetCard();
+
+			if (pCard != NULL)
+			{
+				pCard->Save(OutFile);
+			}
+		}
+	}
+}
 // ========= Setters and Getters Functions =========
 
 

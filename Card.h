@@ -43,7 +43,10 @@ public:
 	// They should be overridden appropriately by each inherited class
 
 	///TODO: Decide the parameters that you should pass to each function ====	
-	
+	virtual void Save(ofstream& OutFile) = 0;
+	virtual void Load(ifstream& Infile) = 0;
+	virtual Card* Copy() const = 0;
+	void Setposition(const CellPosition& pos);
 	//virtual void Save(ofstream &OutFile) = 0;	// Saves the GameObject parameters to the file
 	//virtual void Load(ifstream &Infile) = 0;	// Loads and Reads the GameObject parameters from the file
 

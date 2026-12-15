@@ -49,7 +49,10 @@ void Cell::SetHighlighted(bool h)
 {
 	highlighted = h;
 }
-
+bool Cell::selected() const
+{
+	return highlighted;
+}
 // ======= Drawing Functions ======= 
 
 void Cell::Draw(Output* pOutput) const

@@ -43,6 +43,12 @@ public:
 
 	void RemoveCardFromCell(const CellPosition & pos); // Removes the Card of the Cell of the passed "position"
 	void UpdatePlayerCell(Player* player, const CellPosition& newPosition);
+	bool Selectedcardpos(const CellPosition& pos);
+	bool selected();
+	Card* Getselectedcard();
+	void Selectcardpos(const CellPosition& pos);
+	int CountCards() const;
+	void SaveAll(ofstream& OutFile) const;
 	void SetRangeHighlight(ChessCard* pCard, bool highlight); // highlights (or un-highlights) all cells in the chess card's range
 	void ApplyToPlayersInRange(ChessCard* pCard);             // calls the card's effect on every player standing in its range
 	int CountPlayersInRange(ChessCard* pCard); // how many alive players stand in the card's range

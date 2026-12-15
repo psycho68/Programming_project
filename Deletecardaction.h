@@ -12,7 +12,3 @@
 
 		virtual ~Deletecardaction();
 	};
-
-
-};
-
