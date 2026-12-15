@@ -133,6 +133,7 @@
     <ClCompile Include="AddCardAction.cpp" />
     <ClCompile Include="ApplicationManager.cpp" />
     <ClCompile Include="Card.cpp" />
+    <ClCompile Include="Card_BNS.cpp" />
     <ClCompile Include="Card_CEL.cpp" />
     <ClCompile Include="Card_CRD.cpp" />
     <ClCompile Include="Card_KNG.cpp" />
@@ -206,6 +207,7 @@
     <ClInclude Include="AddCardAction.h" />
     <ClInclude Include="ApplicationManager.h" />
     <ClInclude Include="Card.h" />
+    <ClInclude Include="Card_BNS.h" />
     <ClInclude Include="Card_CEL.h" />
     <ClInclude Include="Card_CRD.h" />
     <ClInclude Include="Card_KNG.h" />
