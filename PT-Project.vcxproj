@@ -176,6 +176,7 @@
     <ClCompile Include="CMUgraphicsLib\jpeg\jquant2.c" />
     <ClCompile Include="CMUgraphicsLib\jpeg\jutils.c" />
     <ClCompile Include="Copycardaction.cpp" />
+    <ClCompile Include="Deletecardaction.cpp" />
     <ClCompile Include="ExitAction.cpp" />
     <ClCompile Include="Grid.cpp" />
     <ClCompile Include="Input.cpp" />
@@ -183,9 +184,11 @@
     <ClCompile Include="NewGameAction.cpp" />
     <ClCompile Include="NormalCard.cpp" />
     <ClCompile Include="Output.cpp" />
+    <ClCompile Include="Pastecardaction.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="RollDiceAction.cpp" />
+    <ClCompile Include="Selectcardaction.cpp" />
     <ClCompile Include="SwitchToDesignModeAction.cpp" />
     <ClCompile Include="SwitchToPlayModeAction.cpp" />
   </ItemGroup>
@@ -222,6 +225,7 @@
     <ClInclude Include="CMUgraphicsLib\jpeg\jversion.h" />
     <ClInclude Include="Copycardaction.h" />
     <ClInclude Include="DEFS.h" />
+    <ClInclude Include="Deletecardaction.h" />
     <ClInclude Include="ExitAction.h" />
     <ClInclude Include="Grid.h" />
     <ClInclude Include="Input.h" />
@@ -229,8 +233,10 @@
     <ClInclude Include="NewGameAction.h" />
     <ClInclude Include="NormalCard.h" />
     <ClInclude Include="Output.h" />
+    <ClInclude Include="Pastecardaction.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="RollDiceAction.h" />
+    <ClInclude Include="Selectcardaction.h" />
     <ClInclude Include="SwitchToDesignModeAction.h" />
     <ClInclude Include="SwitchToPlayModeAction.h" />
     <ClInclude Include="UI_Info.h" />

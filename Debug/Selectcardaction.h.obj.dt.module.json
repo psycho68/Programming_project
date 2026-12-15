@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Selectcardaction.obj",
+            "outputs": [
+                ".\\Debug\\Selectcardaction.h.obj.dt.module.json",
+                ".\\Debug\\Selectcardaction.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
