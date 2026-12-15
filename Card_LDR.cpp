@@ -1,8 +1,11 @@
 #include "Card_LDR.h"
 
+
 Card_LDR::Card_LDR(const CellPosition & pos) : NormalCard(pos) // set the cell position of the card
 {
-	cardCode = "LDR"; // set the inherited cardCode data member
+	cardCode = "LDR";
+	rows = 1;
+	// set the inherited cardCode data member
 }
 
 Card_LDR::~Card_LDR(void)
@@ -12,8 +15,23 @@ Card_LDR::~Card_LDR(void)
 void Card_LDR::SetRows(int rows)
 {
 	///TOODO: Make any needed validations (if any)
-
-	this->rows = rows;
+	if (rows > 0)
+	{
+		this->rows = rows;
+	}
+	
+}
+bool Card_LDR::CanBeAdded(Grid* pGrid)
+{
+	if (!NormalCard::CanBeAdded(pGrid))
+	{
+		return false;
+	}
+	if (position.VCell() == 0)
+	{
+		return false;
+	}
+	return true;
 }
 
 void Card_LDR::ReadCardInputs(Grid * pGrid)
@@ -30,6 +48,11 @@ void Card_LDR::ReadCardInputs(Grid * pGrid)
 	
 	pOutput->PrintMessage("New Card_LDR: Enter its number of rows ...");
 	int r = pInput->GetInteger(pOutput);
+	while (r <= 0)
+	{
+		pOutput->PrintMessage("Rows must be more than 0.Enter the number of rows again");
+		r = pInput->GetInteger(pOutput);
+	}
 	SetRows(r); // Use the setter to perform the validations
 
 	// [ Note ]:
@@ -43,6 +66,7 @@ void Card_LDR::ReadCardInputs(Grid * pGrid)
 
 }
 
+
 void Card_LDR::Apply(Grid* pGrid, Player* pPlayer)
 {
 
@@ -52,13 +76,32 @@ void Card_LDR::Apply(Grid* pGrid, Player* pPlayer)
 	//    If he reaches a card, show “You have reached a card: <card type, card inputs>. Click to continue.”, wait for a click, then apply the card action.
 	
 	pGrid->PrintErrorMessage("You have reached a card: <" + cardCode + ", Rows=" + to_string(rows) + ">" + ". Click to continue ...");
-
+	CellPosition newPos = pPlayer->GetCell()->GetCellPosition();
+	int newRow = newPos.VCell() - rows;
+	if (newRow < 0)
+	{
+		newRow = 0;
+	}
+	newPos.SetVCell(newRow);
+	MovePlayer(pGrid, pPlayer, newPos, true);
 
 	// 2- Move the player up the number of "rows"
 	
 	///TODO: Complete the function as described in part 2
-
-
-
-
+}
+Card* Card_LDR::Copy()const
+{
+	Card_LDR* pCopy = new Card_LDR(position);
+	pCopy->rows = rows;
+	return pCopy;
+}
+void Card_LDR::Save(ofstream& OutFile)
+{
+	OutFile << cardCode << " " << position.GetCellNum() << " " << rows << endl;
+}
+void Card_LDR::Load(ifstream& InFile)
+{
+	int r;
+	InFile >> r;
+	SetRows(r);
 }
