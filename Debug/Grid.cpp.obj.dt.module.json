@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\Grid.cpp.obj.dt.obj",
+            "primary-output": ".\\Debug\\Grid.obj",
             "outputs": [
                 ".\\Debug\\Grid.cpp.obj.dt.module.json",
                 ".\\Debug\\Grid.cpp.obj.dt.d.json"
