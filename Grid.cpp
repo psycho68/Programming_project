@@ -349,3 +349,26 @@ Grid::~Grid()
 		delete playerList[i];
 	}
 }
+Card* Grid::GetNextCard(const CellPosition& position) const
+{
+	for (int num = position.GetCellNum() + 1; num <= NumVerticalCells * NumHorizontalCells; num++)
+	{
+		CellPosition pos(num);
+		Card* pCard = cellList[pos.VCell()][pos.HCell()]->GetCard();
+		if (pCard != NULL)
+			return pCard;
+	}
+	return NULL;
+}
+
+Card* Grid::GetPreviousCard(const CellPosition& position) const
+{
+	for (int num = position.GetCellNum() - 1; num >= 1; num--)
+	{
+		CellPosition pos(num);
+		Card* pCard = cellList[pos.VCell()][pos.HCell()]->GetCard();
+		if (pCard != NULL)
+			return pCard;
+	}
+	return NULL;
+}

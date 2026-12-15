@@ -9,21 +9,21 @@
 
 class Card_CRD : public NormalCard
 {
-	// Card_CRD Inputs:
-	string direction; // "next" or "previous"
+	
+	string direction; 
 
 public:
-	Card_CRD(const CellPosition& pos); // A Constructor takes card position
+	Card_CRD(const CellPosition& pos); 
 
-	virtual void ReadCardInputs(Grid* pGrid); // Reads the direction in design mode
+	virtual void ReadCardInputs(Grid* pGrid); 
 
-	virtual void Apply(Grid* pGrid, Player* pPlayer); // Moves the player to the next / previous card
+	virtual void Apply(Grid* pGrid, Player* pPlayer); 
 
-	virtual Card* Copy() const; // Returns a new card with the same direction (for copy / paste)
+	virtual Card* Copy() const; 
 
-	virtual void Save(ofstream& OutFile);  // Writes this card's line in the grid file
-	virtual void Load(ifstream& InFile);   // Reads this card's inputs from the grid file
+	virtual void Save(ofstream& OutFile);  
+	virtual void Load(ifstream& InFile);   
 
-	virtual ~Card_CRD(); // A Virtual Destructor
+	virtual ~Card_CRD(); 
 };
 

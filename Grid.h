@@ -48,6 +48,8 @@ public:
 	Card* Getselectedcard();
 	void Selectcardpos(const CellPosition& pos);
 	int CountCards() const;
+	Card* GetNextCard(const CellPosition& position) const;      
+	Card* GetPreviousCard(const CellPosition& position) const;  
 	void SaveAll(ofstream& OutFile) const;
 	void SetRangeHighlight(ChessCard* pCard, bool highlight); // highlights (or un-highlights) all cells in the chess card's range
 	void ApplyToPlayersInRange(ChessCard* pCard);             // calls the card's effect on every player standing in its range
