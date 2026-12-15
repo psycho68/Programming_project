@@ -9,5 +9,5 @@ public:
 	virtual void ApplyOnPlayer(Grid* pGrid, Player* pPlayer); 
 	virtual void Apply(Grid* pGrid, Player* pPlayer);
 	virtual bool CanBeAdded(Grid* pGrid); 
-	virtual ~Card_KNG(); // A Virtual Destructor
+	virtual ~Card_KNG(); 
 };

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Card_Qun.obj",
+            "outputs": [
+                ".\\Debug\\Card_Qun.cpp.obj.dt.module.json",
+                ".\\Debug\\Card_Qun.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -328,7 +328,8 @@
             "c:\\actual_project\\player.h",
             "c:\\actual_project\\grid.h",
             "c:\\actual_project\\card_kng.h",
-            "c:\\actual_project\\chesscard.h"
+            "c:\\actual_project\\chesscard.h",
+            "c:\\actual_project\\card_qun.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
