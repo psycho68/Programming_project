@@ -193,6 +193,7 @@
     <ClCompile Include="RollDiceAction.cpp" />
     <ClCompile Include="savegridaction.cpp" />
     <ClCompile Include="Selectcardaction.cpp" />
+    <ClCompile Include="shufflecardaction.cpp" />
     <ClCompile Include="SwitchToDesignModeAction.cpp" />
     <ClCompile Include="SwitchToPlayModeAction.cpp" />
   </ItemGroup>
@@ -245,6 +246,7 @@
     <ClInclude Include="RollDiceAction.h" />
     <ClInclude Include="savegridaction.h" />
     <ClInclude Include="Selectcardaction.h" />
+    <ClInclude Include="shufflecardaction.h" />
     <ClInclude Include="SwitchToDesignModeAction.h" />
     <ClInclude Include="SwitchToPlayModeAction.h" />
     <ClInclude Include="UI_Info.h" />
