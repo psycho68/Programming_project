@@ -135,7 +135,7 @@ void Grid::Selectcardpos(const CellPosition& pos)
 {
 	for (int i = 0; i < NumVerticalCells; i++)
 		for (int j = 0; j < NumHorizontalCells; j++)
-			cellList[i][j]->sethighlighted(i == pos.VCell() && j == pos.HCell());
+			cellList[i][j]->SetHighlighted(i == pos.VCell() && j == pos.HCell());
 }
 Card* Grid::Getselectedcard()
 {
