@@ -139,8 +139,7 @@ CellPosition Input::GetCellClicked() const
 
 	CellPosition cellPos;
 
-	if ( UI.InterfaceMode == MODE_DESIGN )	
-	{
+	
 		if ( y >= UI.ToolBarHeight && y <= (UI.height - UI.StatusBarHeight))
 		{
 			///TODO: SetHCell and SetVCell of the object cellPost appropriately
@@ -150,7 +149,7 @@ CellPosition Input::GetCellClicked() const
 			cellPos.SetVCell(v);
 			cellPos.SetHCell(h);
 		}
-	}
+	
 
 	return cellPos;
 }
