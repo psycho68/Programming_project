@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\ApplicationManager.obj",
+            "outputs": [
+                ".\\Debug\\ApplicationManager.h.obj.dt.module.json",
+                ".\\Debug\\ApplicationManager.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
