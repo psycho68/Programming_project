@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": ".\\Debug\\Card_SNK.obj",
+            "outputs": [
+                ".\\Debug\\Card_SNK.h.obj.dt.module.json",
+                ".\\Debug\\Card_SNK.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
