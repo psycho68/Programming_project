@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\Player.obj",
+            "primary-output": ".\\Debug\\Player.h.obj.dt.obj",
             "outputs": [
                 ".\\Debug\\Player.h.obj.dt.module.json",
                 ".\\Debug\\Player.h.obj.dt.d.json"

@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": ".\\Debug\\RollDiceAction.obj",
+            "primary-output": ".\\Debug\\RollDiceAction.cpp.obj.dt.obj",
             "outputs": [
                 ".\\Debug\\RollDiceAction.cpp.obj.dt.module.json",
                 ".\\Debug\\RollDiceAction.cpp.obj.dt.d.json"

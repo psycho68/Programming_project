@@ -7,13 +7,14 @@
 Player::Player(Cell* pCell, int playerNum) : playerNum(playerNum), lives(INITIAL_LIVES), health(INITIAL_HEALTH), justRolled(0)
 {
 	this->pCell = pCell;
+	skipNextRoll = false;
 	// initialized kol haga gdeeda in player.h
 	// Make all the needed initialization or validations
 }
 
 // ====== Setters and Getters ======
 
-void Player::SetCell(Cell * cell)
+void Player::SetCell(Cell* cell)
 {
 	pCell = cell;
 }
@@ -26,7 +27,7 @@ Cell* Player::GetCell() const
 void Player::SetLives(int lives)
 {
 	// Make any needed validations
-	if (lives < 0) {lives = 0;}
+	if (lives < 0) { lives = 0; }
 	if (lives > INITIAL_LIVES) { lives = INITIAL_LIVES; }
 	this->lives = lives;
 }
@@ -38,7 +39,9 @@ int Player::GetLives() const
 void Player::SetHealth(int health)
 {
 	if (health < 0)
-	{health = 0;}
+	{
+		health = 0;
+	}
 	if (health > INITIAL_HEALTH) { health = INITIAL_HEALTH; }
 	this->health = health;
 }
@@ -89,15 +92,15 @@ void Player::ClearDrawing(Output* pOutput) const
 	//       You will use pCell->GetCard() of class Cell and GetCellColor() of class Card
 	//       (Note: NO need for the dynamic_cast here to know the color, 
 	//              the virtual GetCellColor() performs the operation)
-	
-	
+
+
 	///TODO: use the appropriate output function to draw the player with "cellColor" (to clear it)
 
 }
 
 // ====== Game Functions ======
 
-void Player::Move(Grid * pGrid, int diceNumber)
+void Player::Move(Grid* pGrid, int diceNumber)
 {
 
 	///TODO: Implement this function as mentioned in the guideline steps (numbered below) below
@@ -153,9 +156,18 @@ void Player::Reset()
 	justRolled = 0;
 }
 
-void Player::AppendPlayerInfo(string & playersInfo) const
+void Player::AppendPlayerInfo(string& playersInfo) const
 {
-	playersInfo += "P" + to_string(playerNum) + "(" ;
+	playersInfo += "P" + to_string(playerNum) + "(";
 	playersInfo += to_string(health) + ", ";
 	playersInfo += to_string(lives) + ")";
+}
+void Player::SetSkipNextRoll(bool s)
+{
+	skipNextRoll = s;
+}
+
+bool Player::GetSkipNextRoll() const
+{
+	return skipNextRoll;
 }
