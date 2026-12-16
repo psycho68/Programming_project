@@ -1,9 +1,37 @@
 ﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  SwitchToPlayModeAction.cpp
+  SwitchToDesignModeAction.cpp
+  Selectcardaction.cpp
+  savegridaction.cpp
+  RollDiceAction.cpp
+  Player.cpp
+  Pastecardaction.cpp
   opengridaction.cpp
-  Card_SNK.cpp
-C:\Phase2_Code\Phase_2\opengridaction.cpp(14,10): error C1083: Cannot open include file: 'Card_MOV.h': No such file or directory
+C:\Phase2_Code\Phase_2\opengridaction.cpp(15,10): error C1083: Cannot open include file: 'Card_DIC.h': No such file or directory
+  NormalCard.cpp
+  NewGameAction.cpp
+  movecardaction.cpp
+  InputDiceValueAction.cpp
+  Grid.cpp
+  ExitAction.cpp
+  Deletecardaction.cpp
+  Copycardaction.cpp
+  ChessCard.cpp
+  Cell.cpp
+  Card_ROK.cpp
+  Card_Qun.cpp
+  Generating Code...
+  Compiling...
+  Card_NYT.cpp
+  Card_MOV.cpp
+  Card_LDR.cpp
+  Card_KNG.cpp
   Card_CRD.cpp
+  Card.cpp
+  AddCardAction.cpp
+  Generating Code...
+  Skipping... (no relevant changes detected)
+  Card_SNK.cpp
   Card_CEL.cpp
   Card_BNS.cpp
   ApplicationManager.cpp
-  Generating Code...
