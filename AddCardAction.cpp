@@ -5,6 +5,12 @@
 #include "Card_LDR.h"
 #include "Card_KNG.h"
 #include "Card_Qun.h"
+#include "Card_SNK.h"
+#include "Card_CEL.h"
+#include "Card_CRD.h"
+#include "Card_MOV.h"
+#include "Card_DIC.h"
+#include "Card_BNS.h"
 #include "Card_ROK.h"
 #include "Card_NYT.h"
 
@@ -53,6 +59,18 @@ void AddCardAction::Execute()
 		pCard = new Card_KNG(cardPosition);
 	else if (cardCode == "QUN")
 		pCard = new Card_QUN(cardPosition);
+	else if (cardCode == "SNK")
+		pCard = new Card_SNK(cardPosition);
+	else if (cardCode == "CEL")
+		pCard = new Card_CEL(cardPosition);
+	else if (cardCode == "CRD")
+		pCard = new Card_CRD(cardPosition);
+	else if (cardCode == "MOV")
+		pCard = new Card_MOV(cardPosition);
+	else if (cardCode == "DIC")
+		pCard = new Card_DIC(cardPosition);
+	else if (cardCode == "BNS")
+		pCard = new Card_BNS(cardPosition);
 	else if (cardCode == "ROK")
 		pCard = new Card_ROK(cardPosition);
 	else if (cardCode == "NYT")
