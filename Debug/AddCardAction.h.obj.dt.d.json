@@ -1,13 +1,13 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "c:\\actual_project\\addcardaction.h",
+        "Source": "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\addcardaction.h",
         "ProvidedModule": "",
         "Includes": [
-            "c:\\actual_project\\action.h",
-            "c:\\actual_project\\applicationmanager.h",
-            "c:\\actual_project\\defs.h",
-            "c:\\actual_project\\cmugraphicslib\\cmugraphics.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\action.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\applicationmanager.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\defs.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cmugraphicslib\\cmugraphics.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\string",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\yvals_core.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",
@@ -311,14 +311,14 @@
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\mcx.h",
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\imm.h",
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\ime_cmodes.h",
-            "c:\\actual_project\\cmugraphicslib\\mousequeue.h",
-            "c:\\actual_project\\cmugraphicslib\\version.h",
-            "c:\\actual_project\\cmugraphicslib\\keyqueue.h",
-            "c:\\actual_project\\cmugraphicslib\\image.h",
-            "c:\\actual_project\\cmugraphicslib\\colors.h",
-            "c:\\actual_project\\ui_info.h",
-            "c:\\actual_project\\cell.h",
-            "c:\\actual_project\\cellposition.h"
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cmugraphicslib\\mousequeue.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cmugraphicslib\\version.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cmugraphicslib\\keyqueue.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cmugraphicslib\\image.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cmugraphicslib\\colors.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\ui_info.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cell.h",
+            "c:\\users\\eng.amr sayed\\source\\repos\\programming_project\\cellposition.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
